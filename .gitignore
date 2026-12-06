@@ -1,0 +1,32 @@
+# Secrets and credentials — never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+!id_ed25519.pub
+credentials*
+*secret*
+.ssh/
+.aws/
+.gnupg/
+.netrc
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Build artifacts and dependencies
+__pycache__/
+*.pyc
+node_modules/
+dist/
+build/
+*.log
+tmp/
