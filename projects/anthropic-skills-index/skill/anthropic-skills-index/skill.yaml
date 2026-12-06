@@ -1,0 +1,5 @@
+name: "anthropic_skills_index"
+title: "Anthropic Skills Index"
+description: "Index of Anthropic's official skills with Muse overlap verdicts. Check before building UI, visual art, themed artifacts, documents or testing a web app, and before co-authoring a structured document, to see whether a stocked or installable Anthropic skill applies."
+category: "Learning and customization"
+include_in_prompt: true

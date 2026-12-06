@@ -25,6 +25,7 @@ Deliverables by Muse — public review only
 | --- | --- | --- |
 | [blog](projects/blog/) | 個人ブログ（Hugo + PaperMod）。公開: https://meitokuta.github.io/blog/ | 進行中（2026-12-06 開始） |
 | [agent-board](projects/agent-board/) | AIエージェント活用情報を自動収集する Muse スペース「エージェント用ボード」の手実装ソース | 進行中（2026-12-06 開始） |
+| [anthropic-skills-index](projects/anthropic-skills-index/) | Anthropic 公式 Skills 全19件のカタログと判定を持つ Muse 用メタスキル（改良版ハイブリッド設計） | 完了（2026-12-07 作成） |
 
 ## アクセス
 
