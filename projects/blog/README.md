@@ -53,6 +53,7 @@ ShowToc: true
 - `content/about.md` — About ページ
 - `docs/rules.md` — ブログ設定とコンテンツ作成の運用ルール（正式版）
 - `layouts/_partials/post_meta.html` — カテゴリを記事冒頭に表示するための PaperMod 上書き
+- `static/ogp.png` — OGP 画像（favicon は置かない）
 - `archetypes/default.md` — 新規記事の雛形
 - `themes/PaperMod/` — テーマ（git submodule。更新は submodule の更新として行う）
 - `../../.github/workflows/blog.yml` — ビルド＆デプロイ用 GitHub Actions（リポジトリ直下に配置）
