@@ -1,0 +1,17 @@
+/* License notice shown at the end of each post (see layouts/_partials/extend_post_content.html). */
+.post-license {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+    color: var(--secondary);
+    font-size: 0.85rem;
+}
+
+.post-license p {
+    margin: 0;
+}
+
+.post-license a {
+    color: inherit;
+    text-decoration: underline;
+}

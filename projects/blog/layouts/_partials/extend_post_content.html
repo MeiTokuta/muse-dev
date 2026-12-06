@@ -1,0 +1,7 @@
+{{- /* Blog rules 2-5: license notice at the end of each post.
+       Credited to "Mei Tokuta" — the only place the full handle name appears (rules, section 1). */ -}}
+{{- if eq .Section "posts" }}
+<footer class="post-license">
+  <p>© {{ .Date.Year }} Mei Tokuta — この記事は <a href="https://creativecommons.org/licenses/by/4.0/deed.ja" rel="license noopener noreferrer" target="_blank">CC BY 4.0</a> の下で公開されています。</p>
+</footer>
+{{- end }}

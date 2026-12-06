@@ -2,7 +2,7 @@
 
 ## 概要
 
-徳田の素朴な個人ブログ「ideo, lingvo」。Hugo + PaperMod で構築する静的サイトです。公開面の名前表記は「徳田」で統一します（ルール詳細は `docs/rules.md`）。
+徳田の素朴な個人ブログ「ideo, lingvo」。Hugo + PaperMod で構築する静的サイトです。公開面の名前表記は原則「徳田」で統一します（唯一の例外はライセンス表示の「Mei Tokuta」名義。ルール詳細は `docs/rules.md`）。
 
 - ソース（記事Markdown・設定）はこのフォルダ（`muse-dev/projects/blog/`）で管理します
 - 公開は専用リポジトリ [MeiTokuta/blog](https://github.com/MeiTokuta/blog) の `gh-pages` ブランチから GitHub Pages で行います
@@ -62,11 +62,11 @@ ShowToc: true
 
 このプロジェクトは、内容によって2つのライセンスを使い分けます。条文は `LICENSES/` フォルダに置きます（方式は REUSE Specification の慣例に倣ったものです）。
 
-- **文章・画像: CC BY 4.0**（`LICENSES/CC-BY-4.0.txt`）— `content/` 以下の文章（記事、About 等）と `static/` 以下の画像が対象です。再利用の際のクレジット表記は「徳田」とし、出典としてこのブログへのリンクを添えてください
+- **文章・画像: CC BY 4.0**（`LICENSES/CC-BY-4.0.txt`）— `content/` 以下の文章（記事、About 等）と `static/` 以下の画像が対象です。再利用の際のクレジット表記は「Mei Tokuta」とし、出典としてこのブログへのリンクを添えてください（クレジット表記は、公開面でフルネームを使う唯一の例外です）
 - **コード・設定: MIT License**（`LICENSES/MIT.txt`）— 上記以外の自作部分が対象です。`hugo.toml`、`layouts/`、`archetypes/`、この README や `docs/` の管理文書、および関連するワークフロー（リポジトリ直下の `.github/workflows/blog.yml`）を含みます
 - **対象外** — `themes/PaperMod/` は git submodule であり、テーマ自体のライセンスに従います
 
-なお、サイトのフッターには権利表示を出しません（ルール 2-5）。ライセンスの明示は、この README と `LICENSES/` で行います。
+なお、サイト全体のフッターには権利表示を出しませんが、各記事の本文末尾にはライセンス表示（「© 〈公開年〉 Mei Tokuta — この記事は CC BY 4.0 の下で公開されています。」）を出します（ルール 2-5）。あわせて、この README と `LICENSES/` でもライセンスを明示します。
 
 ## デプロイの仕組み
 
