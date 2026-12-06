@@ -1,5 +1,6 @@
 baseURL = "https://meitokuta.github.io/blog/"
 locale = "ja-JP"
+hasCJKLanguage = true
 defaultContentLanguage = "ja"
 title = "ideo, lingvo"
 theme = "PaperMod"
