@@ -1,0 +1,9 @@
+{
+  "description": "An information board for collecting and browsing AI agent use ideas, AGENTS.md and prompt know-how, model comparisons, and published Skills and tips.",
+  "entry": "client/dist/index.html",
+  "managedCronJobs": ["ezientoyong-bodo-daily-refresh"],
+  "name": "エージェント用ボード",
+  "platformVersion": 31,
+  "runtime": "typescript",
+  "slug": "ezientoyong-bodo"
+}
