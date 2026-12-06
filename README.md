@@ -23,7 +23,7 @@ Deliverables by Muse — public review only
 
 | プロジェクト | 概要 | 状態 |
 | --- | --- | --- |
-| （まだありません） | 最初のプロジェクト作成時にここへ追記します | — |
+| [blog](projects/blog/) | 個人ブログ（Hugo + PaperMod）。公開: https://meitokuta.github.io/blog/ | 進行中（2026-12-06 開始） |
 
 ## アクセス
 

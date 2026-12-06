@@ -1,0 +1,72 @@
+baseURL = "https://meitokuta.github.io/blog/"
+locale = "ja-JP"
+defaultContentLanguage = "ja"
+title = "徳田銘のブログ"
+theme = "PaperMod"
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 10
+
+[params]
+  env = "production"
+  title = "徳田銘のブログ"
+  description = "徳田の個人ブログ。記事は AI が書いたり、徳田が書いたり、一緒に書いたり。"
+  author = "徳田銘 (Mei Tokuta)"
+  DateFormat = "2006-01-02"
+  defaultTheme = "auto"
+  disableThemeToggle = false
+  ShowReadingTime = true
+  ShowShareButtons = false
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowWordCount = false
+  ShowToc = true
+  TocOpen = false
+  comments = false
+
+[params.homeInfoParams]
+  Title = "徳田銘のブログ"
+  Content = "調べものや思索をまとめた記事と、個人的な書き散らしを置く場所です。記事は AI が書いたり、徳田が書いたり、一緒に書いたりします。"
+
+[[params.socialIcons]]
+  name = "github"
+  url = "https://github.com/MeiTokuta/blog"
+
+[[params.socialIcons]]
+  name = "rss"
+  url = "index.xml"
+
+[params.fuseOpts]
+  isCaseSensitive = false
+  shouldSort = true
+  location = 0
+  distance = 1000
+  threshold = 0.4
+  minMatchCharLength = 0
+  keys = ["title", "permalink", "summary", "content"]
+
+[[menu.main]]
+  identifier = "archives"
+  name = "アーカイブ"
+  url = "/archives/"
+  weight = 10
+
+[[menu.main]]
+  identifier = "search"
+  name = "検索"
+  url = "/search/"
+  weight = 20
+
+[[menu.main]]
+  identifier = "tags"
+  name = "タグ"
+  url = "/tags/"
+  weight = 30
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[markup.goldmark.renderer]
+  unsafe = false

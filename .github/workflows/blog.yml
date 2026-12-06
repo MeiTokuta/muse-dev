@@ -1,0 +1,59 @@
+# ブログ (projects/blog) をビルドして、公開専用リポジトリ
+# MeiTokuta/blog の gh-pages ブランチへデプロイするワークフロー。
+#
+# 前提（リポジトリ所有者が GitHub 画面で一度だけ設定する）:
+#   1. 細粒度 Personal Access Token を作成する
+#      - Resource owner: MeiTokuta / Repository access: MeiTokuta/blog のみ
+#      - Permissions: Contents = Read and write
+#   2. このリポジトリ (muse-dev) の Settings > Secrets and variables > Actions に
+#      Secret 名 `BLOG_DEPLOY_TOKEN` で上記トークンを登録する
+#   3. MeiTokuta/blog の Settings > Pages で、Build and deployment の
+#      Source を「Deploy from a branch」、Branch を「gh-pages / (root)」にする
+#      （gh-pages ブランチは初回デプロイ成功後に現れる）
+#
+# Secret 未設定の間は Deploy ステップが失敗する（ビルドまでは成功する）。
+
+name: Deploy blog
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "projects/blog/**"
+      - ".github/workflows/blog.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-blog
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout (with PaperMod submodule)
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Setup Hugo
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: "0.171.1"
+          extended: true
+
+      - name: Build
+        run: hugo --minify
+        working-directory: projects/blog
+
+      - name: Deploy to MeiTokuta/blog (gh-pages)
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          personal_token: ${{ secrets.BLOG_DEPLOY_TOKEN }}
+          external_repository: MeiTokuta/blog
+          publish_branch: gh-pages
+          publish_dir: ./projects/blog/public
+          commit_message: "Deploy blog from muse-dev@${{ github.sha }}"
