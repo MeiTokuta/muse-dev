@@ -1,7 +1,7 @@
 baseURL = "https://meitokuta.github.io/blog/"
 locale = "ja-JP"
 defaultContentLanguage = "ja"
-title = "徳田銘のブログ"
+title = "ideo, lingvo"
 theme = "PaperMod"
 enableRobotsTXT = true
 
@@ -10,9 +10,10 @@ enableRobotsTXT = true
 
 [params]
   env = "production"
-  title = "徳田銘のブログ"
+  title = "ideo, lingvo"
   description = "徳田の個人ブログ。記事は AI が書いたり、徳田が書いたり、一緒に書いたり。"
-  author = "徳田銘 (Mei Tokuta)"
+  author = "徳田"
+  hideFooter = true
   DateFormat = "2006-01-02"
   defaultTheme = "auto"
   disableThemeToggle = false
@@ -27,7 +28,7 @@ enableRobotsTXT = true
   comments = false
 
 [params.homeInfoParams]
-  Title = "徳田銘のブログ"
+  Title = "ideo, lingvo"
   Content = "調べものや思索をまとめた記事と、個人的な書き散らしを置く場所です。記事は AI が書いたり、徳田が書いたり、一緒に書いたりします。"
 
 [[params.socialIcons]]

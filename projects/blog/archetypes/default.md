@@ -1,14 +1,11 @@
 ---
-title: "{{ replace .Name "-" " " | title }}"
+title: "記事タイトル"
 date: {{ .Date }}
 draft: true
+categories: ["AI生成記事"]
 tags: []
 description: ""
 ShowToc: true
 ---
 
-本文を書きます。
-
----
-
-この記事は徳田と Muse が一緒に書きました。
+本文を書く．句読点は全角カンマ「，」と全角ピリオド「．」を用い，だ・である調とする．

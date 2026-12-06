@@ -2,7 +2,7 @@
 
 ## 概要
 
-徳田銘（Mei Tokuta）の素朴な個人ブログ。Hugo + PaperMod で構築する静的サイトです。
+徳田の素朴な個人ブログ「ideo, lingvo」。Hugo + PaperMod で構築する静的サイトです。公開面の名前表記は「徳田」で統一します（ルール詳細は `docs/rules.md`）。
 
 - ソース（記事Markdown・設定）はこのフォルダ（`muse-dev/projects/blog/`）で管理します
 - 公開は専用リポジトリ [MeiTokuta/blog](https://github.com/MeiTokuta/blog) の `gh-pages` ブランチから GitHub Pages で行います
@@ -15,7 +15,7 @@
 
 ## 状態
 
-進行中（2026-12-06 セットアップ完了・公開中。同日、運用ルール `docs/rules.md` を採用）
+進行中（2026-12-06 セットアップ完了・公開中。同日、運用ルール `docs/rules.md` を採用し、徳田の指示で全面改訂）
 
 ## 確認方法
 
@@ -26,8 +26,8 @@
 
 詳細なルールは [docs/rules.md](docs/rules.md) を参照してください。要点だけ:
 
-1. `content/posts/` に `YYYY-MM-DD-slug.md` のような名前でファイルを作る
-2. 先頭に下記のフロントマター（メタ情報）を付け、本文を Markdown で書く
+1. `content/posts/` に `YYYYMMDD.md`（同日2記事目以降は `YYYYMMDD_02.md`）という名前でファイルを作る
+2. 先頭に下記のフロントマター（メタ情報）を付け、本文を Markdown で書く。本文はだ・である調、句読点は全角の「，」「．」を使う
 3. `main` へ push すると GitHub Actions が自動でビルド・公開する（要: 後述の Secret 設定）
 
 ```markdown
@@ -35,6 +35,7 @@
 title: "記事タイトル"
 date: 2026-12-06
 draft: false
+categories: ["AI生成記事"]
 tags: ["雑記"]
 ShowToc: true
 ---
@@ -51,6 +52,7 @@ ShowToc: true
 - `content/archives.md` / `content/search.md` — PaperMod のアーカイブ／検索ページ定義
 - `content/about.md` — About ページ
 - `docs/rules.md` — ブログ設定とコンテンツ作成の運用ルール（正式版）
+- `layouts/_partials/post_meta.html` — カテゴリを記事冒頭に表示するための PaperMod 上書き
 - `archetypes/default.md` — 新規記事の雛形
 - `themes/PaperMod/` — テーマ（git submodule。更新は submodule の更新として行う）
 - `../../.github/workflows/blog.yml` — ビルド＆デプロイ用 GitHub Actions（リポジトリ直下に配置）
