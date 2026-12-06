@@ -1,0 +1,23 @@
+name: gitleaks
+
+# リポジトリ全体の秘密情報スキャン（全履歴）。
+# push / pull_request のたびに自動実行され、検出時はジョブが失敗する。
+# 手元でも同じチェックを回せる: gitleaks git .（全履歴）/ gitleaks dir .（作業ツリー）
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  gitleaks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # 全履歴をスキャンするため
+      - uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

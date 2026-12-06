@@ -2,10 +2,16 @@
 .env
 .env.*
 !.env.example
+.envrc
+.npmrc
+.pypirc
 *.pem
 *.key
 *.p12
 *.pfx
+*.p8
+*.jks
+*.keystore
 id_rsa*
 id_ed25519*
 !id_ed25519.pub
@@ -15,6 +21,13 @@ credentials*
 .aws/
 .gnupg/
 .netrc
+
+# State and local data — may contain sensitive values
+*.tfstate
+*.tfstate.*
+*.sqlite
+*.sqlite3
+*.db
 
 # OS / editor junk
 .DS_Store
