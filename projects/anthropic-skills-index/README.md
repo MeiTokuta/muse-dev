@@ -51,4 +51,4 @@ Anthropic 公式 Skills 集（[anthropics/skills](https://github.com/anthropics/
 ## 出典・ライセンス
 
 - カタログの元である Anthropic 公式 Skills は Apache License 2.0（各 Skill の LICENSE.txt 参照）。本プロジェクトのカタログはその名称・概要・URL の索引であり、本文の複製ではありません。
-- 本プロジェクト自体のライセンスは、このリポジトリ全体の方針に従い未設定です。
+- 本プロジェクト自体（メタスキルとカタログ）は MIT License です（`LICENSE` 参照）。Anthropic 公式 Skills 自体は本プロジェクトには含まれておらず、MIT の対象ではありません。その場導入で取得した公式 Skill を再配布する場合は、元の Apache License 2.0 と各 Skill の `LICENSE.txt` に従ってください。
