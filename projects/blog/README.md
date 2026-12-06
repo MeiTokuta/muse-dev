@@ -15,7 +15,7 @@
 
 ## 状態
 
-進行中（2026-12-06 セットアップ開始。同日、デプロイ用 Secret `BLOG_DEPLOY_TOKEN` の登録が完了し、初回デプロイを確認中）
+進行中（2026-12-06 セットアップ完了・公開中。同日、運用ルール `docs/rules.md` を採用）
 
 ## 確認方法
 
@@ -23,6 +23,8 @@
 - 記事ソース: `content/posts/` 以下の Markdown ファイル
 
 ## 記事の書き方
+
+詳細なルールは [docs/rules.md](docs/rules.md) を参照してください。要点だけ:
 
 1. `content/posts/` に `YYYY-MM-DD-slug.md` のような名前でファイルを作る
 2. 先頭に下記のフロントマター（メタ情報）を付け、本文を Markdown で書く
@@ -47,6 +49,8 @@ ShowToc: true
 - `hugo.toml` — サイト全体の設定（タイトル、baseURL、PaperMod のパラメータ）
 - `content/posts/` — 記事（Markdown）
 - `content/archives.md` / `content/search.md` — PaperMod のアーカイブ／検索ページ定義
+- `content/about.md` — About ページ
+- `docs/rules.md` — ブログ設定とコンテンツ作成の運用ルール（正式版）
 - `archetypes/default.md` — 新規記事の雛形
 - `themes/PaperMod/` — テーマ（git submodule。更新は submodule の更新として行う）
 - `../../.github/workflows/blog.yml` — ビルド＆デプロイ用 GitHub Actions（リポジトリ直下に配置）

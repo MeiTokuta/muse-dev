@@ -65,6 +65,12 @@ enableRobotsTXT = true
   url = "/tags/"
   weight = 30
 
+[[menu.main]]
+  identifier = "about"
+  name = "About"
+  url = "/about/"
+  weight = 40
+
 [outputs]
   home = ["HTML", "RSS", "JSON"]
 
