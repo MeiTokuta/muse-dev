@@ -58,6 +58,16 @@ ShowToc: true
 - `themes/PaperMod/` — テーマ（git submodule。更新は submodule の更新として行う）
 - `../../.github/workflows/blog.yml` — ビルド＆デプロイ用 GitHub Actions（リポジトリ直下に配置）
 
+## ライセンス
+
+このプロジェクトは、内容によって2つのライセンスを使い分けます。条文は `LICENSES/` フォルダに置きます（方式は REUSE Specification の慣例に倣ったものです）。
+
+- **文章・画像: CC BY 4.0**（`LICENSES/CC-BY-4.0.txt`）— `content/` 以下の文章（記事、About 等）と `static/` 以下の画像が対象です。再利用の際のクレジット表記は「徳田」とし、出典としてこのブログへのリンクを添えてください
+- **コード・設定: MIT License**（`LICENSES/MIT.txt`）— 上記以外の自作部分が対象です。`hugo.toml`、`layouts/`、`archetypes/`、この README や `docs/` の管理文書、および関連するワークフロー（リポジトリ直下の `.github/workflows/blog.yml`）を含みます
+- **対象外** — `themes/PaperMod/` は git submodule であり、テーマ自体のライセンスに従います
+
+なお、サイトのフッターには権利表示を出しません（ルール 2-5）。ライセンスの明示は、この README と `LICENSES/` で行います。
+
 ## デプロイの仕組み
 
 `projects/blog/**` に変更が push されると、リポジトリ直下の `.github/workflows/blog.yml` が:
