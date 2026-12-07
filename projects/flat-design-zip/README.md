@@ -6,7 +6,14 @@ Windows 8〜8.1 頃の Metro フラットデザインを、懐古ではなく現
 
 ## 状態
 
-初版（Version 1.0、2026-12-07 公開）。これは完成形ではなく、作者が今後自分の好みに合わせてチューニングし、「私のスキル」として育てていく前提の初版です。
+Version 1.1（2026-12-08 公開。初版 1.0 は 2026-12-07）。これは完成形ではなく、作者が今後自分の好みに合わせてチューニングし、「私のスキル」として育てていく前提の版です。
+
+v1.1 の変更点:
+
+- セリフ体候補（EB Garamond／Baskerville 系／ドットコロンの Seshat・Tenderness）を試作見本で実際に見比べ、見出しの既定は EB Garamond に確定した。
+- Pattern B を再構成した。階段の作り方は「推奨＝両端を決めて補間する素直なグラデーション（OKLCH で明度等間隔）」、「オプション＝和色で階段（伝統色の色名で段を作る。段差と色相の揺れは味として許容）」の2方式とした。和色2系統（深縹系・藤系）の評価もフィールドノートとして収録した。
+- フリーのセリフ体 Seshat（ドットコロン・佐賀野宇宙氏、CC0）を `fonts/` に同梱した（WOFF2 と原典 OTF）。Garamond に次ぐ次点という評価付きのオプション。
+- 注釈付きリファレンスボード（SVG）を `references/` に同梱した。Pattern A の構成、ジップの較正（8px は失敗・2px が解）、Pattern B の階段を1枚にまとめたもので、AI の較正用であると同時に、人が見て全体像を掴むためのものでもある。レイアウトのコピー用ではない。
 
 ## 設計の核
 
@@ -24,8 +31,8 @@ Windows 8〜8.1 頃の Metro フラットデザインを、懐古ではなく現
 
 ## 導入方法
 
-`skill/flat-design-zip/` フォルダを、そのまま自分の Muse の `~/workspace/custom-skills/flat-design-zip/` へコピーしてください。`muse.skill_search` で `flat_design_zip` が検索対象になります。
+`skill/flat-design-zip/` フォルダを、そのまま自分の Muse の `~/workspace/custom-skills/flat-design-zip/` へコピーしてください。`muse.skill_search` で `flat_design_zip` が検索対象になります。同梱の `fonts/`（Seshat）と `references/`（リファレンスボード）も一緒にコピーされます。Seshat は CC0 のため、自分のプロジェクトへそのまま組み込めます。
 
 ## ライセンス
 
-MIT License（`LICENSE` 参照）。対象は本プロジェクト全体（Skill 本体とドキュメント）です。
+MIT License（`LICENSE` 参照）。対象は本プロジェクト（Skill 本体とドキュメント）です。なお同梱フォント Seshat は、作者である佐賀野宇宙氏による CC0 提供であり、本プロジェクトの MIT ライセンスの対象外です。

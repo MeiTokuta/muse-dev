@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="960" viewBox="0 0 1200 960">
+  <!-- Flat Design + Zip — Reference Board (prototype)
+       Reference only: copy the principles, not this layout.
+       Palette: paper #F4F2ED, ink #191817, slate #2B2B28, mist #E2DFD8, cobalt #1F49C7.
+       Pattern B staircase shown: Fuji (wisteria) wa-iro family. -->
+  <rect x="0" y="0" width="1200" height="960" fill="#F4F2ED"/>
+
+  <!-- Header -->
+  <text x="48" y="78" font-family="'EB Garamond','Noto Serif CJK JP','Noto Serif JP',serif" font-size="44" fill="#191817">Flat Design + Zip — Reference Board<tspan fill="#1F49C7">.</tspan></text>
+  <text x="48" y="112" font-family="'Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="15" fill="#191817">Reference only — copy the principles, not this layout.</text>
+  <rect x="48" y="128" width="1104" height="2" fill="#1F49C7"/>
+
+  <!-- ============ Pattern A ============ -->
+  <text x="48" y="182" font-family="'EB Garamond','Noto Serif CJK JP','Noto Serif JP',serif" font-size="28" fill="#191817">Pattern A — Zip Accent</text>
+  <text x="48" y="208" font-family="'Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" fill="#191817">High-saturation accent, restricted to line / point / link. Faces stay achromatic.</text>
+
+  <!-- mini composition -->
+  <rect x="48" y="228" width="520" height="300" fill="#FFFFFF"/>
+  <text x="72" y="272" font-family="'EB Garamond','Noto Serif CJK JP','Noto Serif JP',serif" font-size="30" fill="#191817">ideo, lingvo<tspan fill="#1F49C7">.</tspan></text>
+  <rect x="72" y="288" width="472" height="2" fill="#1F49C7"/>
+  <rect x="72" y="306" width="296" height="120" fill="#191817"/>
+  <rect x="380" y="306" width="164" height="56" fill="#E2DFD8"/>
+  <rect x="380" y="370" width="164" height="56" fill="#2B2B28"/>
+  <text x="72" y="452" font-family="'Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" fill="#191817">Article title in serif — hierarchy by size and typeface, not weight.</text>
+  <text x="72" y="478" font-family="'Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" fill="#1F49C7">hyperlink (cobalt)</text>
+  <rect x="72" y="492" width="472" height="2" fill="#1F49C7"/>
+
+  <!-- annotations A -->
+  <g font-family="'Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" fill="#191817">
+    <rect x="592" y="238" width="10" height="2" fill="#191817"/>
+    <text x="612" y="243">zip — 2px divider line, cobalt #1F49C7</text>
+    <rect x="592" y="278" width="10" height="2" fill="#191817"/>
+    <text x="612" y="283">point — a single punctuation mark (title period)</text>
+    <rect x="592" y="318" width="10" height="2" fill="#191817"/>
+    <text x="612" y="323">link — hyperlinks only</text>
+    <rect x="592" y="358" width="10" height="2" fill="#191817"/>
+    <text x="612" y="363">faces — paper / ink / slate / mist only; never the accent</text>
+    <rect x="592" y="398" width="10" height="2" fill="#191817"/>
+    <text x="612" y="403">the accent works by placement, not quantity</text>
+  </g>
+
+  <!-- calibration strip (left column) -->
+  <text x="48" y="586" font-family="'Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" fill="#191817">Zip calibration (from prototyping):</text>
+  <rect x="48" y="600" width="300" height="8" fill="#1F49C7"/>
+  <text x="48" y="632" font-family="'Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" fill="#191817">8px — too loud: it shouts over the type. ×</text>
+  <rect x="48" y="652" width="300" height="2" fill="#1F49C7"/>
+  <text x="48" y="684" font-family="'Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" fill="#191817">2px — the zip: a line, not a band. ✓</text>
+
+  <!-- ============ Pattern B ============ -->
+  <text x="640" y="586" font-family="'EB Garamond','Noto Serif CJK JP','Noto Serif JP',serif" font-size="28" fill="#191817">Pattern B — Colour Field Gradient</text>
+  <text x="640" y="612" font-family="'Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" fill="#191817">Low-saturation colour on faces, monotonic dark → light in reading order.</text>
+
+  <!-- staircase: Fuji (wisteria) wa-iro family -->
+  <g font-family="'Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="14">
+    <rect x="640" y="632" width="512" height="36" fill="#493759"/>
+    <text x="656" y="656" fill="#F4F2ED">深紫 #493759</text>
+    <rect x="640" y="668" width="512" height="36" fill="#4D5AAF"/>
+    <text x="656" y="692" fill="#F4F2ED">紺桔梗 #4D5AAF</text>
+    <rect x="640" y="704" width="512" height="36" fill="#706CAA"/>
+    <text x="656" y="728" fill="#F4F2ED">藤納戸 #706CAA</text>
+    <rect x="640" y="740" width="512" height="36" fill="#867BA9"/>
+    <text x="656" y="764" fill="#F4F2ED">紫苑色 #867BA9</text>
+    <rect x="640" y="776" width="512" height="36" fill="#BBBCDE"/>
+    <text x="656" y="800" fill="#191817">藤色 #BBBCDE — ink text on pale steps</text>
+  </g>
+  <text x="640" y="844" font-family="'Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" fill="#191817">Wa-iro staircase (option). Recommended default: a computed</text>
+  <text x="640" y="866" font-family="'Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" fill="#191817">gradient with equal lightness steps (OKLCH).</text>
+
+  <!-- footer -->
+  <rect x="48" y="900" width="1104" height="2" fill="#1F49C7"/>
+  <text x="48" y="932" font-family="'Noto Sans CJK JP','Noto Sans JP',sans-serif" font-size="13" fill="#191817">Square corners. No shadows, no gloss, no decorative gradients. Dark mode is designed, not inverted.</text>
+</svg>
