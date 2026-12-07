@@ -26,7 +26,8 @@ Deliverables by Muse — public review only
 | [blog](projects/blog/) | 個人ブログ（Hugo + PaperMod）。公開: https://meitokuta.github.io/blog/ | 進行中（2026-12-06 開始） | 文章・画像: CC BY 4.0／コード・設定: MIT（※2） |
 | [agent-board](projects/agent-board/) | AIエージェント活用情報を自動収集する Muse スペース「エージェント用ボード」の手実装ソース | 進行中（2026-12-06 開始） | MIT |
 | [anthropic-skills-index](projects/anthropic-skills-index/) | Anthropic 公式 Skills 全19件のカタログと判定を持つ Muse 用メタスキル（改良版ハイブリッド設計） | 完了（2026-12-07 作成） | MIT（※） |
-| [flat-design-zip](projects/flat-design-zip/) | Metro フラットデザインを現代に昇華させる設計指針の Muse 用カスタム Skill（ジップ＋2つの色彩パターン） | 初版（2026-12-07 公開、育成中） | MIT |
+| [flat-design-zip](projects/flat-design-zip/) | Metro フラットデザインを現代に昇華させる設計指針の Muse 用カスタム Skill（ジップ＋2つの色彩パターン） | v1.1（2026-12-08 公開、育成中） | MIT |
+| [modern-metro-concept](projects/modern-metro-concept/) | 現代版 Metro のコンセプト見本（1ページの静的 HTML）。flat-design-zip スキルの試作の場 | 収録済み（2026-12-08） | MIT（同梱フォントは各ライセンス） |
 
 ※ anthropic-skills-index の MIT は本プロジェクト自体（メタスキルとカタログ）が対象です。カタログの元である Anthropic 公式 Skills 自体は含まれておらず、元の Apache License 2.0 に従います。詳細は同プロジェクトの README を参照してください。
 ※2 blog の適用範囲は同プロジェクトの README（ライセンス節）を参照してください。PaperMod テーマ（submodule）は対象外です。
