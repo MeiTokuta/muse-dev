@@ -1,0 +1,5 @@
+name: "flat_design_zip"
+title: "Flat Design + Zip"
+description: "Design guidelines for sublimating Windows 8-era Metro flat design for today: strictly flat surfaces, a thin 'zip' divider line, serif display type, and two selectable colour strategies — a high-saturation accent restricted to lines, points and links, or low-saturation primary colours used as colour fields flowing dark to light in reading order. Use for UI, web pages, Spaces and other visual design work that should avoid AI-template habits (rounded bento cards, neon gradients, extra-bold grotesque headlines)."
+category: "Creation"
+include_in_prompt: false
