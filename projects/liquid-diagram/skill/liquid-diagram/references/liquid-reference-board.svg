@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1560" viewBox="0 0 1200 1560" font-family="Palatino, 'Palatino Linotype', 'EB Garamond', Georgia, serif">
+  <rect width="1200" height="1560" fill="#FFFFFF"/>
+  <!-- header -->
+  <text x="60" y="70" font-size="34" fill="#000000">Liquid Diagram — Reference Board</text>
+  <text x="60" y="102" font-size="17" fill="#666666">Copy the principles, never the layout. One hero colour, fixed roles, serif lettering, thin orthogonal flow.</text>
+  <line x1="60" y1="126" x2="1140" y2="126" stroke="#4D4D4D" stroke-width="1.5"/>
+
+  <!-- 1 palette -->
+  <text x="60" y="172" font-family="Helvetica, Arial, sans-serif" font-size="13" letter-spacing="3" fill="#666666">01 — COLOUR ROLES (MEASURED FROM LFM3, ARXIV:2612.00514)</text>
+  <g font-size="15">
+    <rect x="60" y="192" width="160" height="72" fill="#6A2CCC"/>
+    <text x="76" y="222" fill="#FFFFFF" font-weight="bold">Hero violet</text>
+    <text x="76" y="246" fill="#FFFFFF" font-size="13">#6A2CCC · protagonist</text>
+    <rect x="236" y="192" width="160" height="72" fill="#3E137A"/>
+    <text x="252" y="222" fill="#FFFFFF" font-weight="bold">Hero dark</text>
+    <text x="252" y="246" fill="#FFFFFF" font-size="13">#3E137A · deepest</text>
+    <rect x="412" y="192" width="160" height="72" fill="#A580E0"/>
+    <text x="428" y="222" fill="#FFFFFF">Hero mid tint</text>
+    <text x="428" y="246" fill="#FFFFFF" font-size="13">#A580E0 · mid step</text>
+    <rect x="588" y="192" width="160" height="72" fill="#DBCDFF"/>
+    <text x="604" y="222" fill="#000000">Hero pale tint</text>
+    <text x="604" y="246" fill="#000000" font-size="13">#DBCDFF · adjacent</text>
+    <rect x="764" y="192" width="160" height="72" fill="#F0E9F9"/>
+    <text x="780" y="222" fill="#000000">Pale field</text>
+    <text x="780" y="246" fill="#000000" font-size="13">#F0E9F9 · summary</text>
+    <rect x="940" y="192" width="200" height="72" fill="#EAEAEA" stroke="#4D4D4D" stroke-width="0.75"/>
+    <text x="956" y="222" fill="#000000">Neutral / routine</text>
+    <text x="956" y="246" fill="#000000" font-size="13">#EAEAEA · #999999 routine</text>
+  </g>
+  <text x="60" y="292" font-size="15" fill="#666666">Comparison series only, muted, distinct markers: teal #005959 (triangle) · burgundy #990000 (circle) · orange #D96C00 (diamond) · grey #737373 (square)</text>
+
+  <!-- 2 box vocabulary + mini diagram -->
+  <text x="60" y="348" font-family="Helvetica, Arial, sans-serif" font-size="13" letter-spacing="3" fill="#666666">02 — BOX VOCABULARY AND FLOW</text>
+  <rect x="60" y="368" width="1080" height="330" fill="#F9F9F9" stroke="#BFBFBF" stroke-width="1"/>
+  <text x="1056" y="394" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" letter-spacing="2" fill="#666666">A WORKED MINI-DIAGRAM</text>
+  <!-- input pill -->
+  <rect x="110" y="500" width="150" height="52" rx="26" fill="#FFFFFF" stroke="#4D4D4D"/>
+  <text x="185" y="533" text-anchor="middle" font-size="18">Input</text>
+  <line x1="260" y1="526" x2="318" y2="526" stroke="#4D4D4D" stroke-width="1.2"/>
+  <polygon points="318,526 306,521 306,531" fill="#4D4D4D"/>
+  <!-- neutral -->
+  <rect x="320" y="500" width="170" height="52" fill="#EAEAEA" stroke="#4D4D4D" stroke-width="0.75"/>
+  <text x="405" y="533" text-anchor="middle" font-size="18">Prepare</text>
+  <line x1="490" y1="526" x2="548" y2="526" stroke="#4D4D4D" stroke-width="1.2"/>
+  <polygon points="548,526 536,521 536,531" fill="#4D4D4D"/>
+  <circle cx="519" cy="526" r="13" fill="#FFFFFF" stroke="#4D4D4D"/>
+  <text x="519" y="532" text-anchor="middle" font-size="16">+</text>
+  <!-- hero -->
+  <rect x="550" y="500" width="190" height="52" fill="#6A2CCC"/>
+  <text x="645" y="533" text-anchor="middle" font-size="18" fill="#FFFFFF" font-weight="bold">Key operation</text>
+  <line x1="740" y1="526" x2="798" y2="526" stroke="#4D4D4D" stroke-width="1.2"/>
+  <polygon points="798,526 786,521 786,531" fill="#4D4D4D"/>
+  <!-- routine -->
+  <rect x="800" y="500" width="150" height="52" fill="#999999"/>
+  <text x="875" y="533" text-anchor="middle" font-size="18" fill="#FFFFFF">Norm</text>
+  <line x1="950" y1="526" x2="988" y2="526" stroke="#4D4D4D" stroke-width="1.2"/>
+  <polygon points="1000,526 988,521 988,531" fill="#4D4D4D"/>
+  <rect x="1000" y="500" width="110" height="52" rx="26" fill="#FFFFFF" stroke="#4D4D4D"/>
+  <text x="1055" y="533" text-anchor="middle" font-size="18">Output</text>
+  <!-- annotations -->
+  <text x="405" y="486" text-anchor="middle" font-size="13" fill="#737373">annotation above the arrow</text>
+  <text x="645" y="580" text-anchor="middle" font-size="13" fill="#666666">gloss below the box, smaller and greyer</text>
+  <!-- dashed alternative -->
+  <line x1="645" y1="552" x2="645" y2="620" stroke="#6A2CCC" stroke-width="1.2" stroke-dasharray="7 6"/>
+  <line x1="645" y1="620" x2="858" y2="620" stroke="#6A2CCC" stroke-width="1.2" stroke-dasharray="7 6"/>
+  <polygon points="870,620 858,615 858,625" fill="#6A2CCC"/>
+  <text x="662" y="612" font-size="14" font-style="italic" fill="#6A2CCC">or = alternative only</text>
+  <rect x="870" y="596" width="170" height="48" fill="#EAEAEA" stroke="#4D4D4D" stroke-width="0.75"/>
+  <text x="955" y="626" text-anchor="middle" font-size="16">Detail breakout</text>
+  <text x="60" y="726" font-size="15" fill="#666666">Equal boxes per level · equal gaps · 90-degree bends only · circled operators (+, x, sigma) sit on the line · no shadows, no icons, no gradients.</text>
+
+  <!-- 3 stepped strip -->
+  <text x="60" y="782" font-family="Helvetica, Arial, sans-serif" font-size="13" letter-spacing="3" fill="#666666">03 — A SEQUENCE IS A STEPPED STRIP, NOT A GRADIENT</text>
+  <g>
+    <rect x="60" y="802" width="64" height="52" fill="#E9E0FF"/><text x="92" y="834" text-anchor="middle" font-size="17">C</text>
+    <rect x="132" y="802" width="64" height="52" fill="#DBCDFF"/><text x="164" y="834" text-anchor="middle" font-size="17">C</text>
+    <rect x="204" y="802" width="64" height="52" fill="#6A2CCC"/><text x="236" y="834" text-anchor="middle" font-size="17" fill="#FFFFFF">G</text>
+    <rect x="276" y="802" width="64" height="52" fill="#E9E0FF"/><text x="308" y="834" text-anchor="middle" font-size="17">C</text>
+    <rect x="348" y="802" width="64" height="52" fill="#A580E0"/><text x="380" y="834" text-anchor="middle" font-size="17">S</text>
+    <rect x="420" y="802" width="64" height="52" fill="#DBCDFF"/><text x="452" y="834" text-anchor="middle" font-size="17">C</text>
+    <rect x="492" y="802" width="64" height="52" fill="#6A2CCC"/><text x="524" y="834" text-anchor="middle" font-size="17" fill="#FFFFFF">G</text>
+    <rect x="564" y="802" width="64" height="52" fill="#E9E0FF"/><text x="596" y="834" text-anchor="middle" font-size="17">C</text>
+    <rect x="636" y="802" width="64" height="52" fill="#A580E0"/><text x="668" y="834" text-anchor="middle" font-size="17">S</text>
+    <rect x="708" y="802" width="64" height="52" fill="#DBCDFF"/><text x="740" y="834" text-anchor="middle" font-size="17">C</text>
+    <rect x="780" y="802" width="64" height="52" fill="#3E137A"/><text x="812" y="834" text-anchor="middle" font-size="17" fill="#FFFFFF">G</text>
+    <rect x="852" y="802" width="64" height="52" fill="#E9E0FF"/><text x="884" y="834" text-anchor="middle" font-size="17">C</text>
+  </g>
+  <text x="60" y="884" font-size="15" fill="#000000"><tspan font-weight="bold">C</tspan> common unit (13)    <tspan font-weight="bold">S</tspan> special unit (5)    <tspan font-weight="bold">G</tspan> global unit (6)    — one legend line beneath the strip</text>
+
+  <!-- 4 chart -->
+  <text x="60" y="952" font-family="Helvetica, Arial, sans-serif" font-size="13" letter-spacing="3" fill="#666666">04 — CHART</text>
+  <text x="270" y="990" text-anchor="middle" font-size="15">(a) Panel title above</text>
+  <line x1="110" y1="1000" x2="110" y2="1180" stroke="#000000" stroke-width="1"/>
+  <line x1="110" y1="1180" x2="480" y2="1180" stroke="#000000" stroke-width="1"/>
+  <line x1="110" y1="1090" x2="480" y2="1090" stroke="#E5E5E5"/>
+  <line x1="110" y1="1035" x2="480" y2="1035" stroke="#E5E5E5"/>
+  <polyline points="130,1150 230,1100 330,1065 460,1015" fill="none" stroke="#6A2CCC" stroke-width="4"/>
+  <g fill="#6A2CCC"><circle cx="130" cy="1150" r="6"/><circle cx="230" cy="1100" r="6"/><circle cx="330" cy="1065" r="6"/><circle cx="460" cy="1015" r="6"/></g>
+  <polyline points="130,1165 230,1145 330,1130 460,1110" fill="none" stroke="#737373" stroke-width="1.5"/>
+  <g fill="#737373"><rect x="124" y="1159" width="11" height="11"/><rect x="224" y="1139" width="11" height="11"/><rect x="324" y="1124" width="11" height="11"/><rect x="454" y="1104" width="11" height="11"/></g>
+  <text x="250" y="1008" font-size="15" font-weight="bold" fill="#6A2CCC">Own series — direct label</text>
+  <text x="150" y="1216" font-size="14" fill="#666666">Legend, one row below:</text>
+  <text x="330" y="1216" font-size="14" fill="#6A2CCC">-- Own</text>
+  <text x="410" y="1216" font-size="14" fill="#737373">-- Other</text>
+
+  <!-- 5 table -->
+  <text x="640" y="952" font-family="Helvetica, Arial, sans-serif" font-size="13" letter-spacing="3" fill="#666666">05 — TABLE (BOOKTABS)</text>
+  <g font-size="16">
+    <line x1="640" y1="986" x2="1140" y2="986" stroke="#000000" stroke-width="2.5"/>
+    <text x="640" y="1018" font-weight="bold">Model</text>
+    <text x="940" y="1018" text-anchor="middle" font-weight="bold">Score</text>
+    <text x="1080" y="1018" text-anchor="middle" font-weight="bold">Cost</text>
+    <line x1="640" y1="1032" x2="1140" y2="1032" stroke="#000000" stroke-width="1"/>
+    <text x="640" y="1066" font-weight="bold">Ours</text>
+    <text x="940" y="1066" text-anchor="middle" font-weight="bold">71.4</text>
+    <text x="1080" y="1066" text-anchor="middle" font-weight="bold">1.3</text>
+    <text x="640" y="1100">Other A</text>
+    <text x="940" y="1100" text-anchor="middle">64.0</text>
+    <text x="1080" y="1100" text-anchor="middle">2.8</text>
+    <text x="640" y="1134">Other B</text>
+    <text x="940" y="1134" text-anchor="middle">57.5</text>
+    <text x="1080" y="1134" text-anchor="middle">3.7</text>
+    <line x1="640" y1="1150" x2="1140" y2="1150" stroke="#000000" stroke-width="1"/>
+    <text x="640" y="1184" font-style="italic">Ratio vs. best other</text>
+    <text x="940" y="1184" text-anchor="middle" font-style="italic">1.12×</text>
+    <text x="1080" y="1184" text-anchor="middle" font-style="italic">2.2× less</text>
+    <line x1="640" y1="1200" x2="1140" y2="1200" stroke="#000000" stroke-width="2.5"/>
+  </g>
+  <text x="640" y="1236" font-size="15" fill="#666666">No vertical rules · no zebra · hero row bold · summary italic.</text>
+
+  <!-- pale summary -->
+  <rect x="60" y="1280" width="1080" height="120" rx="18" fill="#F0E9F9"/>
+  <text x="92" y="1328" font-size="17">The pale field is the single exception: one large-radius container for the summary / abstract of a page.</text>
+  <text x="92" y="1358" font-size="17">Everything else is square or small-radius, flat, and hairline-stroked.</text>
+
+  <!-- caption specimen + footer -->
+  <text x="60" y="1446" font-size="16"><tspan font-weight="bold">Fig. N: A caption is a claim, in bold,</tspan> followed by plain instructions for reading the figure —</text>
+  <text x="60" y="1472" font-size="16">what is grouped, what the colours mean, and what to notice first.</text>
+  <line x1="60" y1="1484" x2="1140" y2="1484" stroke="#4D4D4D" stroke-width="1"/>
+  <text x="60" y="1516" font-size="14" fill="#666666">Source analysed: LFM3 Technical Report, Liquid AI, arXiv:2612.00514 (2026). Principles only — do not copy the report's figures. Skill: liquid_diagram v1.0.</text>
+</svg>

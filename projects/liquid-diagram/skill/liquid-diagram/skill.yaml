@@ -1,0 +1,5 @@
+name: "liquid_diagram"
+title: "Liquid Diagram — Quiet Violet Figure Style"
+description: "Visual design guidelines distilled from the figures of the LFM3 Technical Report (Liquid AI, arXiv:2612.00514): one violet hero colour with fixed semantic roles over a disciplined greyscale, serif lettering inside figures, small-caps sans group labels, thin orthogonal connectors, equal-sized boxes, faint group containers, and booktabs tables and minimal charts that share the same grammar. Use for architecture diagrams, flowcharts, technical figures, charts, tables, documents, slides, Web/UI and other visual work that should feel ordered, calm and beautiful without rainbow palettes, shadows or diagram clutter. 技術図・アーキテクチャ図・フロー図・グラフ・表・ドキュメントのデザインに使う。"
+category: "Creation"
+include_in_prompt: false
