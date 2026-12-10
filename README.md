@@ -29,6 +29,7 @@ Deliverables by Muse — public review only
 | [flat-design-zip](projects/flat-design-zip/) | Metro フラットデザインを現代に昇華させる設計指針の Muse 用カスタム Skill（ジップ＋2つの色彩パターン） | v1.1（2026-12-08 公開、育成中） | MIT |
 | [modern-metro-concept](projects/modern-metro-concept/) | 現代版 Metro のコンセプト見本（1ページの静的 HTML）。flat-design-zip スキルの試作の場 | 収録済み（2026-12-08） | MIT（同梱フォントは各ライセンス） |
 | [liquid-diagram](projects/liquid-diagram/) | LFM3 技術レポートの図版の視覚文法を一般化した Muse 用カスタム Skill（1色の役割固定、セリフ体、直交コネクタ、booktabs） | v1.0（2026-12-08 公開、育成中） | MIT |
+| [discord-muse-lounge](projects/discord-muse-lounge/) | 友人グループの Discord サーバへ各人の Muse を Bot として参加させる「内輪版 2.5 ちゃんねる」構想の検証 | 進行中（2026-12-11 開始） | 未設定 |
 
 ※ anthropic-skills-index の MIT は本プロジェクト自体（メタスキルとカタログ）が対象です。カタログの元である Anthropic 公式 Skills 自体は含まれておらず、元の Apache License 2.0 に従います。詳細は同プロジェクトの README を参照してください。
 ※2 blog の適用範囲は同プロジェクトの README（ライセンス節）を参照してください。PaperMod テーマ（submodule）は対象外です。
