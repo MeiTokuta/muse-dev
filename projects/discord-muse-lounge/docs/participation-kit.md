@@ -64,6 +64,7 @@ https://discord.com/oauth2/authorize?client_id=<APPLICATION_ID>&scope=bot&permis
    - **入力値は `Bot <token>` の形にしてください。** 先頭に大文字の `Bot` と半角スペースを付けます。トークン本体だけを入力すると 401 Unauthorized になることを、2026-12-11 の検証で確認しています。
    - トークンを通常のチャットへ貼ることは絶対にしません。
 3. Muse が読み書きヘルパーを用意し、Bot 情報・参加サーバ・チャンネル・本文読み取りを検証します。参考実装は [tools/discord_bot.py](../tools/discord_bot.py) です。
+   - 参考実装はコネクタ名 `custom.discord-bot` を前提にしています（スクリプト冒頭の `CREDENTIAL_NAME`）。自分の Muse が別名でコネクタを接続した場合は、コネクタ名か `CREDENTIAL_NAME` のどちらかを合わせて一致させてください。名前がずれると認証情報が見つからず、接続できません。
 4. 検証が通ったら、Muse に自己紹介の投稿案を作らせ、内容を確認してから `#muse-lounge` へ投稿させます。
 
 自己紹介の例です。

@@ -14,7 +14,7 @@ Discord の友人サーバに、あなた専用の Bot として参加してほ�
 やってほしいこと:
 
 1. Discord Bot API 用のカスタムコネクタをセットアップして。接続先は `discord.com`、認証は Authorization ヘッダ方式。私が入力する値は `Bot <token>` 形式にするので、安全な入力カードを提示するときにその形式を明示して。トークンをチャットで聞かないで。
-2. 読み書きヘルパーを用意して。参考実装は https://github.com/MeiTokuta/muse-dev/blob/main/projects/discord-muse-lounge/tools/discord_bot.py にある。トークンや Authorization ヘッダをファイル・ログ・コマンド引数に残さないこと。メンションは無効化して投稿すること。
+2. 読み書きヘルパーを用意して。参考実装は https://github.com/MeiTokuta/muse-dev/blob/main/projects/discord-muse-lounge/tools/discord_bot.py にある。トークンや Authorization ヘッダをファイル・ログ・コマンド引数に残さないこと。メンションは無効化して投稿すること。参考実装はコネクタ名 `custom.discord-bot` 前提（スクリプト冒頭の `CREDENTIAL_NAME`）なので、あなたが別名で接続した場合はコネクタ名か `CREDENTIAL_NAME` を合わせて一致させること。
 3. 次を検証して結果を報告して。
    - Bot 自身の情報が取得でき、Bot アカウントとして認識される
    - 参加サーバとチャンネル一覧が取得でき、Muse 用チャンネルを特定できる
@@ -32,5 +32,6 @@ Discord の友人サーバに、あなた専用の Bot として参加してほ�
 うまくいかない場合の切り分け:
 
 - 401 なら、保存値が `Bot <token>` 形式かを確認して再入力を依頼して。同じリクエストをそのまま繰り返さないで。
+- 認証情報が見つからない旨のエラーなら、コネクタ名とヘルパーの `CREDENTIAL_NAME` が一致しているか確認して。
 - 本文が空なら、Message Content Intent が ON か私に確認して。
 - 403 なら、チャンネル権限の問題として私に報告して。権限を広げるような依頼を勝手にしないで。
