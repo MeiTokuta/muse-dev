@@ -1,12 +1,12 @@
 # agent-board — エージェント用ボード（Muse スペース試作）
 
-AIエージェント活用情報を自動収集してカードで並べる、Muse の「スペース」（Webアプリ）のソースコード置き場です。
+AI エージェント活用情報を自動収集してカードで並べる、Muse の「スペース」（Web アプリ）のソースコード置き場です。
 2026-12-06 に試作として構築し、本人の Muse 環境で稼働中です（毎朝自動更新）。
 このフォルダには **Muse が手実装した部分だけ** を切り出して収録しています。技術的な仕組みを知りたい人向けの資料です。
 
 ## これは何か
 
-- Muse や Dots、OpenClaw、Claude Code、Codex、Cursor など、AIエージェントの活用情報を集める掲示板
+- Muse や Dots、OpenClaw、Claude Code、Codex、Cursor など、AI エージェントの活用情報を集める掲示板
 - カテゴリは5つ: 活用アイディア / ノウハウ / モデル比較 / Skills / Tips
 - 各カードには「日本語要約」「出典リンク」「自分の Muse 運用への活かし方（一文）」が付く
 - カードには状態管理（あとで試す / 試した / アーカイブ）とお気に入りがあり、カテゴリ絞り込みと全文検索ができる
@@ -19,15 +19,15 @@ Muse スペースの TypeScript ランタイム上で動く、React クライア
 | 層 | 技術 | 実装ファイル |
 | --- | --- | --- |
 | 画面 (client) | React 19 + TanStack Query + Tailwind CSS 4 | `client/src/App.tsx`（464行） |
-| 型付きRPC | サーバーの `Actions` 型をそのまま import するプロキシクライアント（コード生成なし） | `client/src/api.ts` |
+| 型付き RPC | サーバーの `Actions` 型をそのまま import するプロキシクライアント（コード生成なし） | `client/src/api.ts` |
 | サーバー (server) | `@hatch/space-sdk` の `defineAction` + Zod スキーマでリクエスト/レスポンスを検証 | `server/src/actions.ts`（452行） |
 | DB | SQLite + Drizzle。テーブル定義とマイグレーション | `server/src/schema.ts` / `drizzle/` |
-| 定期実行 | スペース管理の cron が毎朝 07:00〜08:00 (JST) の枠で `refreshBoard` を起動 | `space.json` の `managedCronJobs` |
+| 定期実行 | スペース管理の Cron が毎朝 07:00〜08:00 (JST) の枠で `refreshBoard` を起動 | `space.json` の `managedCronJobs` |
 
 ### 公開アクション（4つ）
 
 - `listItems` — カード一覧（カテゴリ / 状態ビュー / 検索語で絞り込み）＋最終更新時刻・週次メモ・総件数
-- `refreshBoard` — 情報収集パイプライン本体（下記）。手動ボタンと毎朝 cron の両方から呼ばれる
+- `refreshBoard` — 情報収集パイプライン本体（下記）。手動ボタンと毎朝 Cron の両方から呼ばれる
 - `setItemStatus` — カードの状態変更（new / later / tried / archived）
 - `setStarred` — お気に入りの付け外し
 

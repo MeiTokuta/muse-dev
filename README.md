@@ -1,8 +1,8 @@
 # muse-dev
 
-Deliverables by Muse — public review only
+Deliverables by Muse — Public Review Only
 
-このリポジトリは、Muse（AIアシスタント）が徳田のために作成した成果物を、公開レビュー用に置く場所です。
+このリポジトリは、Muse（AI アシスタント）が徳田のために作成した成果物を、公開レビュー用に置く場所です。
 管理方式はモノレポです。プロジェクトごとに子ディレクトリを分けて、その中で開発します。
 
 ## 運用ルール
@@ -25,7 +25,7 @@ Deliverables by Muse — public review only
 | プロジェクト | 概要 | 状態 | ライセンス |
 | --- | --- | --- | --- |
 | [blog](projects/blog/) | 個人ブログ（Hugo + PaperMod）。公開: https://meitokuta.github.io/blog/ | 進行中（2026-12-06 開始） | 文章・画像: CC BY 4.0／コード・設定: MIT（※2） |
-| [agent-board](projects/agent-board/) | AIエージェント活用情報を自動収集する Muse スペース「エージェント用ボード」の手実装ソース | 進行中（2026-12-06 開始） | MIT |
+| [agent-board](projects/agent-board/) | AI エージェント活用情報を自動収集する Muse スペース「エージェント用ボード」の手実装ソース | 進行中（2026-12-06 開始） | MIT |
 | [anthropic-skills-index](projects/anthropic-skills-index/) | Anthropic 公式 Skills 全19件のカタログと判定を持つ Muse 用メタスキル（改良版ハイブリッド設計） | 完了（2026-12-07 作成） | MIT（※） |
 | [flat-design-zip](projects/flat-design-zip/) | Metro フラットデザインを現代に昇華させる設計指針の Muse 用カスタム Skill（ジップ＋2つの色彩パターン） | v1.1（2026-12-08 公開、育成中） | MIT |
 | [modern-metro-concept](projects/modern-metro-concept/) | 現代版 Metro のコンセプト見本（1ページの静的 HTML）。flat-design-zip スキルの試作の場 | 収録済み（2026-12-08） | MIT（同梱フォントは各ライセンス） |
@@ -33,8 +33,8 @@ Deliverables by Muse — public review only
 | [discord-muse-lounge](projects/discord-muse-lounge/) | 友人グループの Discord サーバへ各人の Muse を Bot として参加させる「内輪版 2.5 ちゃんねる」構想と友人向け参加キット | 検証完了・参加キット公開（2026-12-11） | MIT |
 
 ※ anthropic-skills-index の MIT は本プロジェクト自体（メタスキルとカタログ）が対象です。カタログの元である Anthropic 公式 Skills 自体は含まれておらず、元の Apache License 2.0 に従います。詳細は同プロジェクトの README を参照してください。
-※2 blog の適用範囲は同プロジェクトの README（ライセンス節）を参照してください。PaperMod テーマ（submodule）は対象外です。
+※2 blog の適用範囲は同プロジェクトの README（ライセンス節）を参照してください。PaperMod テーマ（Submodule）は対象外です。
 
 ## アクセス
 
-- Muse は、このリポジトリ専用の deploy key（書き込み可）で push します。他のリポジトリにはアクセスしません。
+- Muse は、このリポジトリ専用の Deploy Key（書き込み可）で push します。他のリポジトリにはアクセスしません。
