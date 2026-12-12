@@ -1,0 +1,5 @@
+name: "code_clarity"
+title: "Code Clarity"
+description: "Review or refactor code for readability when explicitly asked: name the reader profile first (experienced maintainer, beginner or domain newcomer, public API consumer, research/experiment code), then reduce concepts, state, errors, branches and seams that do not earn their place, preserving behavior and repository conventions. Adapted from Lakr233's code-clarity with reader-profile calibration and Python notes. コードレビュー・可読性改善・リファクタリングを明示されたときに使う。熟練者と初学者で読みやすさの基準を切り替える。"
+category: "Work and knowledge"
+include_in_prompt: false
