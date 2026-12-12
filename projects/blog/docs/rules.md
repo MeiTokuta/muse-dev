@@ -10,7 +10,7 @@
 - 公開: GitHub Actions が生成 HTML を `MeiTokuta/blog` リポジトリの `gh-pages` ブランチへ push → GitHub Pages で配信
 - 公開 URL: https://meitokuta.github.io/blog/
 - タイトル: **ideo, lingvo**
-- 説明文: 「徳田の個人ブログ。記事は AI が書いたり、徳田が書いたり、一緒に書いたり。」（変更なし）
+- 説明文: 「徳田の個人ブログ。記事は AI が書いたり、徳田が書いたり、一緒に書いたり。」（変更なし）。`params.homeInfoParams` の `Content` にも同文を使う
 
 ## 1. 名前と一人称
 

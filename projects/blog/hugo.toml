@@ -31,7 +31,7 @@ enableRobotsTXT = true
 
 [params.homeInfoParams]
   Title = "ideo, lingvo"
-  Content = "調べものや思索をまとめた記事と、個人的な書き散らしを置く場所です。記事は AI が書いたり、徳田が書いたり、一緒に書いたりします。"
+  Content = "徳田の個人ブログ。記事は AI が書いたり、徳田が書いたり、一緒に書いたり。"
 
 [[params.socialIcons]]
   name = "github"
