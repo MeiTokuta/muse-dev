@@ -32,6 +32,7 @@ Deliverables by Muse — Public Review Only
 | [liquid-diagram](projects/liquid-diagram/) | LFM3 技術レポートの図版の視覚文法を一般化した Muse 用カスタム Skill（1色の役割固定、セリフ体、直交コネクタ、booktabs） | v1.0（2026-12-08 公開、育成中） | MIT |
 | [discord-muse-lounge](projects/discord-muse-lounge/) | 友人グループの Discord サーバへ各人の Muse を Bot として参加させる「内輪版 2.5 ちゃんねる」構想と友人向け参加キット | 検証完了・参加キット公開（2026-12-11） | MIT |
 | [code-clarity](projects/code-clarity/) | Lakr233 氏の code-clarity を読者層プロファイル付きに適応した Muse 用カスタム Skill（コードレビュー・可読性改善・リファクタリング用） | 適応版 v1.0（2026-12-12 公開） | MIT（上流・適応とも） |
+| [cpp-glsl-3d-taste](projects/cpp-glsl-3d-taste/) | 3DCG ツールを使わず C++ と GLSL だけで 3D アニメーションを作る方式の味見。同じお題を SDF レイマーチング／プロシージャルメッシュ／GPT-6.3 Astra の3通りで作り比較（動画・三連画・AGENT.md 付き、Muse で試せる） | 完了（2026-12-13 作成） | MIT |
 
 ※ anthropic-skills-index の MIT は本プロジェクト自体（メタスキルとカタログ）が対象です。カタログの元である Anthropic 公式 Skills 自体は含まれておらず、元の Apache License 2.0 に従います。詳細は同プロジェクトの README を参照してください。
 ※2 blog の適用範囲は同プロジェクトの README（ライセンス節）を参照してください。PaperMod テーマ（Submodule）は対象外です。

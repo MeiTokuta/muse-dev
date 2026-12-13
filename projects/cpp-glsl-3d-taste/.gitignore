@@ -1,0 +1,6 @@
+# build outputs and local renders
+out/
+*.rgb
+sdf-raymarching/sdf_taste
+procedural-mesh/mesh_taste
+astra/astra_scene
