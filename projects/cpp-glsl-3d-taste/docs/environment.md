@@ -82,4 +82,4 @@ g++ -O2 -std=c++17 -o astra_scene astra/main.cpp \
 ## Muse で試す場合
 
 このプロジェクトは、Muse の VM 環境でそのまま試せるように作ってあります。
-詳しい手順と、Muse へ渡す依頼文の例は [../AGENT.md](../AGENT.md) を参照してください。
+詳しい手順と、Muse へ渡す依頼文の例は [../AGENTS.md](../AGENTS.md) を参照してください。

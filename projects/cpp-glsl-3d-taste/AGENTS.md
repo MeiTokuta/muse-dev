@@ -1,4 +1,4 @@
-# AGENT.md — AI エージェント向けガイド
+# AGENTS.md — AI エージェント向けガイド
 
 このプロジェクトは、**Muse で実際に試せます**。
 Blender 等の 3DCG ツールを使わず、C++ と GLSL だけで 3D アニメーションを
@@ -14,7 +14,7 @@ GPU の無い VM（Mesa llvmpipe、ソフトウェア OpenGL）で動くこと�
 
 ```text
 muse-dev リポジトリの projects/cpp-glsl-3d-taste を試してください。
-AGENT.md と docs/environment.md を読んだうえで、
+AGENTS.md と docs/environment.md を読んだうえで、
 scripts/check-env.sh で環境を確認し、scripts/render-all.sh quick で
 3試作をレンダリングして、結果の画像を見せてください。
 実測したフレーム時間も報告してください。
@@ -24,7 +24,7 @@ scripts/check-env.sh で環境を確認し、scripts/render-all.sh quick で
 
 ```text
 cpp-glsl-3d-taste の方式で、別モチーフの小さな 3D アニメーションを
-1つ作ってください。性能予算は AGENT.md の「予算の目安」に従い、
+1つ作ってください。性能予算は AGENTS.md の「予算の目安」に従い、
 まず1フレームだけ描いて絵と実測時間を確認してから本レンダリングしてください。
 ```
 

@@ -12,7 +12,7 @@ Blender 等の 3DCG ツールを使わず、C++ と GLSL だけで 3D アニメ�
 [docs/environment.md](docs/environment.md) を参照してください。
 
 **Muse で実際に試せます。** AI エージェント向けの手順と依頼文の例を
-[AGENT.md](AGENT.md) にまとめてあります。
+[AGENTS.md](AGENTS.md) にまとめてあります。
 
 ## 概要
 
@@ -103,7 +103,7 @@ Astra 版は内部で2倍解像度に描いて縮小するスーパーサンプ�
 - `media/` — 三連画、ポスター画像、レンダリング動画（MP4）
 - `scripts/` — 環境チェックと一括レンダリング
 - `docs/environment.md` — 実行環境、必要なもの、踏んだ罠
-- `AGENT.md` — AI エージェント（Muse 等）向けの試し方
+- `AGENTS.md` — AI エージェント（Muse 等）向けの試し方
 - `LICENSE` — 下記のライセンス本文
 
 ## ライセンス
