@@ -1,0 +1,13 @@
+/* Wrap long lines in code blocks instead of requiring horizontal scrolling. */
+.md-content pre code {
+    white-space: pre-wrap;
+    overflow-x: hidden;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+.md-content .highlight pre code > span > span {
+    min-width: 0;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
