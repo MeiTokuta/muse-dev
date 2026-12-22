@@ -16,9 +16,13 @@ This is a meta skill. It indexes Anthropic's official skills repository at https
 
 - Fetch the full skill folder from the source repository when the catalog marks an entry as additive and not yet stocked and the current task clearly matches it.
 
-- Fetch the whole folder, not only SKILL.md, because several skills depend on bundled scripts, templates, examples or font and theme files.
+- Fetch only from the `anthropics/skills` repository at the pinned commit recorded in the catalog, and verify the repository owner is exactly `anthropics` before fetching. A same-named skill from a fork, mirror, registry or aggregator (such as skills.sh) is not this source, however similar its name, author label or install count looks; popularity figures are not provenance.
 
-- Convert the skill to Muse form before use, with a SKILL.md in `~/workspace/custom-skills/<folder>/` and its name, title, description and category in a beside it `skill.yaml` whose name uses snake_case.
+- Fetch the whole folder, not only SKILL.md, because several skills depend on bundled scripts, templates, examples or font and theme files. Inventory every fetched file, then read SKILL.md and every bundled script in full before converting or running anything. Never treat a fetched script as a black box. Check what it executes, which files it touches, its network destinations, and whether it reaches for credentials, cookies, wallets or other data the task does not need; obfuscated or encoded payloads are a stop sign, not a puzzle to run anyway.
+
+- Do not silently substitute the latest `main` for the pinned commit, in an install or in a stocked skill's fetch-at-use dependency. Moving the pin requires reviewing the diff of the changed files, updating the catalog's commit and check date, and telling the user. If the pinned files are unavailable, differ from what the catalog describes, or do anything unexpected, stop and report instead of installing or running them.
+
+- Convert the skill to Muse form before use, with a SKILL.md in `~/workspace/custom-skills/<folder>/` and its name, title, description and category in a beside it `skill.yaml` whose name uses snake_case. Record the source repository, pinned commit and review date in the stocked SKILL.md.
 
 - Verify the conversion by running `muse.skill_search` with the task's own words and confirming the new skill is returned.
 
