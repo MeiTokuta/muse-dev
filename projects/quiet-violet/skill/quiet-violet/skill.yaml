@@ -1,0 +1,5 @@
+name: "quiet_violet"
+title: "Quiet Violet — Semantic Colour Roles for Technical Figures"
+description: "Visual design guidelines for technical figures and documents: one violet hero colour with a fixed semantic role over a disciplined greyscale, serif lettering inside figures, small-caps sans group labels, thin orthogonal connectors, equal-sized boxes, faint group containers, and booktabs tables and minimal charts that share the same grammar. Palette values are calibrated starting values proposed by this skill. Use for architecture diagrams, flowcharts, technical figures, charts, tables, documents, slides, Web/UI and other visual work that should feel ordered, calm and beautiful without rainbow palettes, shadows or diagram clutter. 技術図・アーキテクチャ図・フロー図・グラフ・表・ドキュメントのデザインに使う。"
+category: "Creation"
+include_in_prompt: false
