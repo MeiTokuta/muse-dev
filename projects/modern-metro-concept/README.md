@@ -16,7 +16,7 @@ Windows 8〜8.1 頃の Metro フラットデザインを、懐古ではなく現
 
 切り替えられるもの:
 
-- **時代・配色**: 2012年のまま／2026年版（Pattern A: コバルトを線・点・リンクに限定）／ローズ版（Pattern B）／深縹版・藤版（Pattern B・和色）
+- **配色**: 高彩度比較（白地に原色タイルを並べた比較用パレット）／2026年版（Pattern A: コバルトを線・点・リンクに限定）／ローズ版（Pattern B）／深縹版・藤版（Pattern B・和色）
 - **ライト／ダーク**: 単なる反転ではなく、それぞれ別設計
 - **書体**: EB Garamond／Libre Baskerville／Baskervville／Seshat／Tenderness（いずれも Noto Serif JP との組み合わせ）
 
@@ -35,4 +35,8 @@ Windows 8〜8.1 頃の Metro フラットデザインを、懐古ではなく現
 
 ## ライセンス
 
-MIT License（`LICENSE` 参照）。対象は本プロジェクトの HTML/CSS/JavaScript です。上記の同梱フォントは各ライセンスに従ってください。
+本プロジェクトは非公式の個人試作であり、Microsoft との提携・公認関係はありません。Metro／Windows の名称は各権利者に帰属します。配色・文言は自前の試作によるもので、特定製品の画面・素材の複製ではありません。
+
+MIT License（`LICENSE` 参照）。対象は作者が自ら書いた HTML/CSS/JavaScript のみです。上記の同梱フォントは各ライセンス（`fonts/` 内のライセンスファイル参照）に従ってください。第三者の素材や商標には及びません。
+
+デザイン分析・Skill 化の権利リスク低減の指針は [docs/design-skill-guidelines.md](../../docs/design-skill-guidelines.md) にまとめています。

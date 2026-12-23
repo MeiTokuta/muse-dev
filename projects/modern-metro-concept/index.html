@@ -69,8 +69,8 @@
         --display-w: 700;
       }
       /* ============ display typeface: Latin face swaps, Japanese stays Noto Serif JP ============
-         These set --font-display only; the 2012 era block below re-declares
-         --font-display later in the sheet, so the 2012 gothic behaviour is
+         These set --font-display only; the vivid era block below re-declares
+         --font-display later in the sheet, so the vivid gothic behaviour is
          untouched by the typeface switch. */
       body[data-font="libre"] {
         --font-display: "Libre Baskerville", "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", serif;
@@ -122,31 +122,31 @@
         --rule: #f4f2ed;
         --focus: #f4f2ed;
       }
-      /* ============ 2012 light: the original loud Windows 8 palette ============ */
-      body[data-era="2012"] {
+      /* ============ vivid light: a high-saturation comparison palette, chosen for this concept ============ */
+      body[data-era="vivid"] {
         --bg: #ffffff;
         --ink: #000000;
-        --accent: #0078d7;
+        --accent: #1464c8;
         --on-accent: #ffffff;
-        --feature: #0078d7;
-        --feature-h: #1c8ae0;
+        --feature: #1464c8;
+        --feature-h: #2e7bd6;
         --feature-t: #ffffff;
-        --wide: #d83b01;
-        --wide-h: #e8541f;
+        --wide: #d64500;
+        --wide-h: #e85d1f;
         --wide-t: #ffffff;
-        --third: #107c10;
-        --third-h: #1c8f1c;
+        --third: #1e7a34;
+        --third-h: #2e8f47;
         --third-t: #ffffff;
-        --cat-a: #e81123;
-        --cat-a-h: #f02a3c;
+        --cat-a: #d92323;
+        --cat-a-h: #e83a3a;
         --cat-a-t: #ffffff;
-        --cat-b: #0078d7;
-        --cat-b-h: #1c8ae0;
+        --cat-b: #1464c8;
+        --cat-b-h: #2e7bd6;
         --cat-b-t: #ffffff;
         --about: #ffffff;
         --about-h: #f2f2f2;
         --about-t: #000000;
-        --panel: #0078d7;
+        --panel: #1464c8;
         --panel-t: #ffffff;
         --panel-num: #ffffff;
         --ctl-border: #000000;
@@ -154,12 +154,12 @@
         --ctl-on: #000000;
         --ctl-on-t: #ffffff;
         --rule: #000000;
-        --focus: #0078d7;
+        --focus: #1464c8;
         --font-display: "Archivo", "Noto Sans JP", sans-serif;
         --display-w: 900;
       }
-      /* ============ 2012 dark: loud tiles on black ============ */
-      body[data-era="2012"][data-theme="dark"] {
+      /* ============ vivid dark: saturated tiles on black ============ */
+      body[data-era="vivid"][data-theme="dark"] {
         --bg: #000000;
         --ink: #ffffff;
         --about: #000000;
@@ -170,7 +170,7 @@
         --ctl-on: #ffffff;
         --ctl-on-t: #000000;
         --rule: #ffffff;
-        --focus: #3aa5f5;
+        --focus: #4fa3e8;
       }
       /* ============ rose: muted Newman-style rose/magenta, used on the faces ============ */
       body[data-era="rose"] {
@@ -469,15 +469,15 @@
         margin: 0;
         word-break: break-word;
       }
-      body[data-era="2012"] .masthead {
-        font-family: "Segoe UI", "Noto Sans JP", sans-serif;
+      body[data-era="vivid"] .masthead {
+        font-family: system-ui, "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
         font-weight: 200;
         letter-spacing: -0.03em;
       }
       /* Baskervville, Seshat and Tenderness ship a single 400 weight: never fake-bold the masthead */
-      body[data-font="baskervville"]:not([data-era="2012"]) .masthead,
-      body[data-font="seshat"]:not([data-era="2012"]) .masthead,
-      body[data-font="tenderness"]:not([data-era="2012"]) .masthead {
+      body[data-font="baskervville"]:not([data-era="vivid"]) .masthead,
+      body[data-font="seshat"]:not([data-era="vivid"]) .masthead,
+      body[data-font="tenderness"]:not([data-era="vivid"]) .masthead {
         font-weight: 400;
       }
       .masthead .accent-dot { color: var(--accent); }
@@ -578,8 +578,8 @@
         color: var(--panel-t);
         padding: 24px;
       }
-      body[data-era="2012"] .panel:nth-child(2) { background: #d83b01; }
-      body[data-era="2012"] .panel:nth-child(3) { background: #107c10; }
+      body[data-era="vivid"] .panel:nth-child(2) { background: #d64500; }
+      body[data-era="vivid"] .panel:nth-child(3) { background: #1e7a34; }
       body[data-era="rose"] .panel:nth-child(2) { background: #dcbfc2; }
       body[data-era="rose"] .panel:nth-child(3) { background: #cfa3ab; }
       body[data-era="rose"][data-theme="dark"] .panel:nth-child(2) { background: #3a2a30; }
@@ -698,7 +698,7 @@
         <div class="ctl-group">
           <span class="ctl-label" id="era-label">配色</span>
           <div class="ctl-row" role="group" aria-labelledby="era-label">
-            <button type="button" class="ctl-btn" id="btn-2012" aria-pressed="false">2012年のまま</button>
+            <button type="button" class="ctl-btn" id="btn-vivid" aria-pressed="false">高彩度比較</button>
             <button type="button" class="ctl-btn" id="btn-2026" aria-pressed="true">2026年版</button>
             <button type="button" class="ctl-btn" id="btn-rose" aria-pressed="false">ローズ版</button>
           </div>
@@ -734,7 +734,7 @@
         </div>
         <p class="era-note" id="era-note">
           <strong>表示中：2026年版。</strong>
-          土台は紙色と墨色に落とし、コバルトは細い仕切り線とタイトルのピリオド、リンクだけに絞りました。タイルの面は無彩色の明度差で組み立て、強く見せたい見出しには明朝（セリフ体）を置きます。「2012年のまま」に切り替えると、当時の原色パレットとゴシックに戻ります。
+          土台は紙色と墨色に落とし、コバルトは細い仕切り線とタイトルのピリオド、リンクだけに絞りました。タイルの面は無彩色の明度差で組み立て、強く見せたい見出しには明朝（セリフ体）を置きます。「高彩度比較」に切り替えると、白地に原色タイルを並べた高彩度パレットとゴシックの組み合わせと比較できます。
         </p>
       </div>
 
@@ -832,6 +832,7 @@
 
       <footer>
         <p>これはコンセプトの見本です。本物のブログは変更していません。</p>
+        <p>非公式の個人試作であり、Microsoft との提携・公認関係はありません。Metro／Windows の名称は各権利者に帰属します。</p>
         <a href="https://meitokuta.github.io/blog/">本物のブログ「ideo, lingvo」はこちら →</a>
       </footer>
 
@@ -840,7 +841,7 @@
     <script>
       (function () {
         var body = document.body;
-        var btn2012 = document.getElementById("btn-2012");
+        var btnVivid = document.getElementById("btn-vivid");
         var btn2026 = document.getElementById("btn-2026");
         var btnRose = document.getElementById("btn-rose");
         var btnHanada = document.getElementById("btn-hanada");
@@ -858,9 +859,9 @@
         var p1Text = document.getElementById("panel1-text");
 
         var NOTE_2026 =
-          "<strong>表示中：2026年版。</strong> 土台は紙色と墨色に落とし、コバルトは細い仕切り線とタイトルのピリオド、リンクだけに絞りました。タイルの面は無彩色の明度差で組み立て、強く見せたい見出しには明朝（セリフ体）を置きます。「2012年のまま」に切り替えると、当時の原色パレットとゴシックに戻ります。";
-        var NOTE_2012 =
-          "<strong>表示中：2012年のまま。</strong> 白地にコバルト、オレンジ、緑、赤の原色タイルが並ぶ当時の配色です。書体も当時のゴシックに戻ります。情報の並びは同じでも、色と書体で印象がまったく変わることが分かります。";
+          "<strong>表示中：2026年版。</strong> 土台は紙色と墨色に落とし、コバルトは細い仕切り線とタイトルのピリオド、リンクだけに絞りました。タイルの面は無彩色の明度差で組み立て、強く見せたい見出しには明朝（セリフ体）を置きます。「高彩度比較」に切り替えると、白地に原色タイルを並べた高彩度パレットとゴシックの組み合わせと比較できます。";
+        var NOTE_VIVID =
+          "<strong>表示中：高彩度比較。</strong> 白地に青、オレンジ、緑、赤の原色タイルが並ぶ高彩度パレットです。書体もゴシックに切り替わります。情報の並びは同じでも、色と書体で印象がまったく変わることが分かります。";
         var NOTE_ROSE =
           "<strong>表示中：ローズ版。</strong> 彩度を落としたローズ〜マゼンタを、コバルト版とは逆にタイルの面で使います。ニューマンの色面画のように面の色そのものが主役で、引き締め役は仕切り線のジップとタイトルのピリオドだけです。肌色・粘土系は Anthropic の粘土色と被るため避け、薔薇色の系統で揃えました。明暗も切り替えられます。";
         var NOTE_HANADA =
@@ -887,13 +888,13 @@
 
         function setEra(era) {
           body.setAttribute("data-era", era);
-          btn2012.setAttribute("aria-pressed", era === "2012" ? "true" : "false");
+          btnVivid.setAttribute("aria-pressed", era === "vivid" ? "true" : "false");
           btn2026.setAttribute("aria-pressed", era === "2026" ? "true" : "false");
           btnRose.setAttribute("aria-pressed", era === "rose" ? "true" : "false");
           btnHanada.setAttribute("aria-pressed", era === "hanada" ? "true" : "false");
           btnFuji.setAttribute("aria-pressed", era === "fuji" ? "true" : "false");
           note.innerHTML =
-            era === "2012" ? NOTE_2012 :
+            era === "vivid" ? NOTE_VIVID :
             era === "rose" ? NOTE_ROSE :
             era === "hanada" ? NOTE_HANADA :
             era === "fuji" ? NOTE_FUJI : NOTE_2026;
@@ -934,7 +935,7 @@
           btnDark.setAttribute("aria-pressed", theme === "dark" ? "true" : "false");
         }
 
-        btn2012.addEventListener("click", function () { setEra("2012"); });
+        btnVivid.addEventListener("click", function () { setEra("vivid"); });
         btn2026.addEventListener("click", function () { setEra("2026"); });
         btnRose.addEventListener("click", function () { setEra("rose"); });
         btnHanada.addEventListener("click", function () { setEra("hanada"); });
