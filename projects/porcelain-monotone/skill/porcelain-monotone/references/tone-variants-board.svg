@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" font-family="Noto Sans CJK JP, Noto Sans JP, Noto Sans, sans-serif">
+<defs><filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feDropShadow dx="0" dy="3" stdDeviation="6" flood-color="#000000" flood-opacity="0.14"/></filter><filter id="media" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.16"/></filter></defs>
+<rect width="1600" height="1000" fill="#F7F8F5"/>
+<text x="64" y="58" font-size="15" letter-spacing="3" fill="#666D68" font-weight="600">TONE VARIANTS — SAME VALUE, DIFFERENT TEMPERATURE</text>
+<text x="64" y="104" font-size="34" font-weight="700" fill="#242826">明度は固定、温度だけを振る</text>
+<text x="1536" y="92" font-size="15" text-anchor="end" fill="#666D68">shadow-only pill vs white pill</text>
+<rect x="64" y="140" width="276" height="768" rx="22" fill="#F7F8F5" stroke="#ECEEEC"/>
+<rect x="88" y="166" width="72" height="36" rx="18" fill="#F7F8F5" filter="url(#soft)"/>
+<circle cx="108" cy="184" r="6" fill="#111312"/>
+<line x1="122" y1="179" x2="146" y2="179" stroke="#111312" stroke-width="2.4"/>
+<line x1="122" y1="189" x2="146" y2="189" stroke="#111312" stroke-width="2.4"/>
+<rect x="244" y="166" width="72" height="36" rx="18" fill="#FFFFFF" filter="url(#soft)"/>
+<circle cx="264" cy="184" r="6" fill="#111312"/>
+<line x1="278" y1="179" x2="302" y2="179" stroke="#111312" stroke-width="2.4"/>
+<line x1="278" y1="189" x2="302" y2="189" stroke="#111312" stroke-width="2.4"/>
+<text x="202.0" y="268" font-size="30" font-weight="300" text-anchor="middle" fill="#242826">Porcelain</text>
+<text x="202.0" y="298" font-size="15" text-anchor="middle" fill="#666D68">白磁（現行）</text>
+<text x="202.0" y="328" font-size="15" text-anchor="middle" fill="#0B66C3">標本目録を見る ↗</text>
+<defs><clipPath id="m0"><rect x="88" y="352" width="228" height="150" rx="16"/></clipPath></defs>
+<g clip-path="url(#m0)" filter="url(#media)"><rect x="88" y="352" width="228" height="150" fill="#E3EBDD"/><path d="M202.0 502 C 199.0 452, 205.0 414, 202.0 382" stroke="#4A7A52" stroke-width="4" fill="none"/><ellipse cx="168.0" cy="444" rx="38" ry="15" fill="#5E9468" transform="rotate(-32 168.0 444)"/><ellipse cx="238.0" cy="422" rx="40" ry="15" fill="#47785A" transform="rotate(28 238.0 422)"/><ellipse cx="174.0" cy="404" rx="30" ry="12" fill="#74A87E" transform="rotate(-26 174.0 404)"/><circle cx="202.0" cy="380" r="18" fill="#D98A4B"/><circle cx="202.0" cy="380" r="8" fill="#B85C38"/><rect x="88" y="486" width="228" height="16" fill="#8A6B4F"/></g>
+<text x="88" y="554" font-size="18" font-weight="700" fill="#242826">見出しは太く、題は細く</text>
+<text x="88" y="584" font-size="14.5" fill="#3A3E3C">本文は濃いグレーで静かに。</text>
+<text x="88" y="610" font-size="14.5" fill="#666D68">補助情報は一段淡く置く。</text>
+<rect x="116.0" y="640" width="172" height="42" rx="21" fill="#ECEEEC"/>
+<rect x="122.0" y="645" width="80" height="32" rx="16" fill="#FFFFFF" filter="url(#soft)"/>
+<text x="162.0" y="667" font-size="15" font-weight="600" text-anchor="middle" fill="#242826">春</text>
+<text x="245.0" y="667" font-size="15" text-anchor="middle" fill="#666D68">秋</text>
+<rect x="116.0" y="706" width="172" height="48" rx="24" fill="#111312"/>
+<text x="202.0" y="737" font-size="16" font-weight="600" text-anchor="middle" fill="#FFFFFF">来館を予約する</text>
+<rect x="88" y="782" width="40" height="30" rx="7" fill="#F7F8F5" stroke="#ECEEEC"/>
+<rect x="135" y="782" width="40" height="30" rx="7" fill="#EFF2F1" stroke="#ECEEEC"/>
+<rect x="182" y="782" width="40" height="30" rx="7" fill="#ECEEEC" stroke="#ECEEEC"/>
+<rect x="229" y="782" width="40" height="30" rx="7" fill="#666D68" stroke="#ECEEEC"/>
+<rect x="276" y="782" width="40" height="30" rx="7" fill="#111312" stroke="#ECEEEC"/>
+<text x="202.0" y="838" font-size="12.5" text-anchor="middle" fill="#666D68">#F7F8F5 · ink #111312</text>
+<rect x="363" y="140" width="276" height="768" rx="22" fill="#F4F7F9" stroke="#E5ECF1"/>
+<rect x="387" y="166" width="72" height="36" rx="18" fill="#F4F7F9" filter="url(#soft)"/>
+<circle cx="407" cy="184" r="6" fill="#10161B"/>
+<line x1="421" y1="179" x2="445" y2="179" stroke="#10161B" stroke-width="2.4"/>
+<line x1="421" y1="189" x2="445" y2="189" stroke="#10161B" stroke-width="2.4"/>
+<rect x="543" y="166" width="72" height="36" rx="18" fill="#FFFFFF" filter="url(#soft)"/>
+<circle cx="563" cy="184" r="6" fill="#10161B"/>
+<line x1="577" y1="179" x2="601" y2="179" stroke="#10161B" stroke-width="2.4"/>
+<line x1="577" y1="189" x2="601" y2="189" stroke="#10161B" stroke-width="2.4"/>
+<text x="501.0" y="268" font-size="30" font-weight="300" text-anchor="middle" fill="#202A31">Pale Blue</text>
+<text x="501.0" y="298" font-size="15" text-anchor="middle" fill="#5F6D76">淡い青</text>
+<text x="501.0" y="328" font-size="15" text-anchor="middle" fill="#0A5CB0">標本目録を見る ↗</text>
+<defs><clipPath id="m1"><rect x="387" y="352" width="228" height="150" rx="16"/></clipPath></defs>
+<g clip-path="url(#m1)" filter="url(#media)"><rect x="387" y="352" width="228" height="150" fill="#E3EBDD"/><path d="M501.0 502 C 498.0 452, 504.0 414, 501.0 382" stroke="#4A7A52" stroke-width="4" fill="none"/><ellipse cx="467.0" cy="444" rx="38" ry="15" fill="#5E9468" transform="rotate(-32 467.0 444)"/><ellipse cx="537.0" cy="422" rx="40" ry="15" fill="#47785A" transform="rotate(28 537.0 422)"/><ellipse cx="473.0" cy="404" rx="30" ry="12" fill="#74A87E" transform="rotate(-26 473.0 404)"/><circle cx="501.0" cy="380" r="18" fill="#D98A4B"/><circle cx="501.0" cy="380" r="8" fill="#B85C38"/><rect x="387" y="486" width="228" height="16" fill="#8A6B4F"/></g>
+<text x="387" y="554" font-size="18" font-weight="700" fill="#202A31">見出しは太く、題は細く</text>
+<text x="387" y="584" font-size="14.5" fill="#333E45">本文は濃いグレーで静かに。</text>
+<text x="387" y="610" font-size="14.5" fill="#5F6D76">補助情報は一段淡く置く。</text>
+<rect x="415.0" y="640" width="172" height="42" rx="21" fill="#E5ECF1"/>
+<rect x="421.0" y="645" width="80" height="32" rx="16" fill="#FFFFFF" filter="url(#soft)"/>
+<text x="461.0" y="667" font-size="15" font-weight="600" text-anchor="middle" fill="#202A31">春</text>
+<text x="544.0" y="667" font-size="15" text-anchor="middle" fill="#5F6D76">秋</text>
+<rect x="415.0" y="706" width="172" height="48" rx="24" fill="#10161B"/>
+<text x="501.0" y="737" font-size="16" font-weight="600" text-anchor="middle" fill="#FFFFFF">来館を予約する</text>
+<rect x="387" y="782" width="40" height="30" rx="7" fill="#F4F7F9" stroke="#E5ECF1"/>
+<rect x="434" y="782" width="40" height="30" rx="7" fill="#EAF0F4" stroke="#E5ECF1"/>
+<rect x="481" y="782" width="40" height="30" rx="7" fill="#E5ECF1" stroke="#E5ECF1"/>
+<rect x="528" y="782" width="40" height="30" rx="7" fill="#5F6D76" stroke="#E5ECF1"/>
+<rect x="575" y="782" width="40" height="30" rx="7" fill="#10161B" stroke="#E5ECF1"/>
+<text x="501.0" y="838" font-size="12.5" text-anchor="middle" fill="#5F6D76">#F4F7F9 · ink #10161B</text>
+<rect x="662" y="140" width="276" height="768" rx="22" fill="#F9F5F5" stroke="#F0E6E7"/>
+<rect x="686" y="166" width="72" height="36" rx="18" fill="#F9F5F5" filter="url(#soft)"/>
+<circle cx="706" cy="184" r="6" fill="#171214"/>
+<line x1="720" y1="179" x2="744" y2="179" stroke="#171214" stroke-width="2.4"/>
+<line x1="720" y1="189" x2="744" y2="189" stroke="#171214" stroke-width="2.4"/>
+<rect x="842" y="166" width="72" height="36" rx="18" fill="#FFFFFF" filter="url(#soft)"/>
+<circle cx="862" cy="184" r="6" fill="#171214"/>
+<line x1="876" y1="179" x2="900" y2="179" stroke="#171214" stroke-width="2.4"/>
+<line x1="876" y1="189" x2="900" y2="189" stroke="#171214" stroke-width="2.4"/>
+<text x="800.0" y="268" font-size="30" font-weight="300" text-anchor="middle" fill="#2C2426">Pale Rose</text>
+<text x="800.0" y="298" font-size="15" text-anchor="middle" fill="#716468">淡いローズ</text>
+<text x="800.0" y="328" font-size="15" text-anchor="middle" fill="#0B66C3">標本目録を見る ↗</text>
+<defs><clipPath id="m2"><rect x="686" y="352" width="228" height="150" rx="16"/></clipPath></defs>
+<g clip-path="url(#m2)" filter="url(#media)"><rect x="686" y="352" width="228" height="150" fill="#E3EBDD"/><path d="M800.0 502 C 797.0 452, 803.0 414, 800.0 382" stroke="#4A7A52" stroke-width="4" fill="none"/><ellipse cx="766.0" cy="444" rx="38" ry="15" fill="#5E9468" transform="rotate(-32 766.0 444)"/><ellipse cx="836.0" cy="422" rx="40" ry="15" fill="#47785A" transform="rotate(28 836.0 422)"/><ellipse cx="772.0" cy="404" rx="30" ry="12" fill="#74A87E" transform="rotate(-26 772.0 404)"/><circle cx="800.0" cy="380" r="18" fill="#D98A4B"/><circle cx="800.0" cy="380" r="8" fill="#B85C38"/><rect x="686" y="486" width="228" height="16" fill="#8A6B4F"/></g>
+<text x="686" y="554" font-size="18" font-weight="700" fill="#2C2426">見出しは太く、題は細く</text>
+<text x="686" y="584" font-size="14.5" fill="#423A3C">本文は濃いグレーで静かに。</text>
+<text x="686" y="610" font-size="14.5" fill="#716468">補助情報は一段淡く置く。</text>
+<rect x="714.0" y="640" width="172" height="42" rx="21" fill="#F0E6E7"/>
+<rect x="720.0" y="645" width="80" height="32" rx="16" fill="#FFFFFF" filter="url(#soft)"/>
+<text x="760.0" y="667" font-size="15" font-weight="600" text-anchor="middle" fill="#2C2426">春</text>
+<text x="843.0" y="667" font-size="15" text-anchor="middle" fill="#716468">秋</text>
+<rect x="714.0" y="706" width="172" height="48" rx="24" fill="#171214"/>
+<text x="800.0" y="737" font-size="16" font-weight="600" text-anchor="middle" fill="#FFFFFF">来館を予約する</text>
+<rect x="686" y="782" width="40" height="30" rx="7" fill="#F9F5F5" stroke="#F0E6E7"/>
+<rect x="733" y="782" width="40" height="30" rx="7" fill="#F4EBEC" stroke="#F0E6E7"/>
+<rect x="780" y="782" width="40" height="30" rx="7" fill="#F0E6E7" stroke="#F0E6E7"/>
+<rect x="827" y="782" width="40" height="30" rx="7" fill="#716468" stroke="#F0E6E7"/>
+<rect x="874" y="782" width="40" height="30" rx="7" fill="#171214" stroke="#F0E6E7"/>
+<text x="800.0" y="838" font-size="12.5" text-anchor="middle" fill="#716468">#F9F5F5 · ink #171214</text>
+<rect x="961" y="140" width="276" height="768" rx="22" fill="#F5F8F4" stroke="#E6EEE5"/>
+<rect x="985" y="166" width="72" height="36" rx="18" fill="#F5F8F4" filter="url(#soft)"/>
+<circle cx="1005" cy="184" r="6" fill="#121713"/>
+<line x1="1019" y1="179" x2="1043" y2="179" stroke="#121713" stroke-width="2.4"/>
+<line x1="1019" y1="189" x2="1043" y2="189" stroke="#121713" stroke-width="2.4"/>
+<rect x="1141" y="166" width="72" height="36" rx="18" fill="#FFFFFF" filter="url(#soft)"/>
+<circle cx="1161" cy="184" r="6" fill="#121713"/>
+<line x1="1175" y1="179" x2="1199" y2="179" stroke="#121713" stroke-width="2.4"/>
+<line x1="1175" y1="189" x2="1199" y2="189" stroke="#121713" stroke-width="2.4"/>
+<text x="1099.0" y="268" font-size="30" font-weight="300" text-anchor="middle" fill="#232B25">Pale Green</text>
+<text x="1099.0" y="298" font-size="15" text-anchor="middle" fill="#626E63">淡い緑</text>
+<text x="1099.0" y="328" font-size="15" text-anchor="middle" fill="#0B66C3">標本目録を見る ↗</text>
+<defs><clipPath id="m3"><rect x="985" y="352" width="228" height="150" rx="16"/></clipPath></defs>
+<g clip-path="url(#m3)" filter="url(#media)"><rect x="985" y="352" width="228" height="150" fill="#E3EBDD"/><path d="M1099.0 502 C 1096.0 452, 1102.0 414, 1099.0 382" stroke="#4A7A52" stroke-width="4" fill="none"/><ellipse cx="1065.0" cy="444" rx="38" ry="15" fill="#5E9468" transform="rotate(-32 1065.0 444)"/><ellipse cx="1135.0" cy="422" rx="40" ry="15" fill="#47785A" transform="rotate(28 1135.0 422)"/><ellipse cx="1071.0" cy="404" rx="30" ry="12" fill="#74A87E" transform="rotate(-26 1071.0 404)"/><circle cx="1099.0" cy="380" r="18" fill="#D98A4B"/><circle cx="1099.0" cy="380" r="8" fill="#B85C38"/><rect x="985" y="486" width="228" height="16" fill="#8A6B4F"/></g>
+<text x="985" y="554" font-size="18" font-weight="700" fill="#232B25">見出しは太く、題は細く</text>
+<text x="985" y="584" font-size="14.5" fill="#353E37">本文は濃いグレーで静かに。</text>
+<text x="985" y="610" font-size="14.5" fill="#626E63">補助情報は一段淡く置く。</text>
+<rect x="1013.0" y="640" width="172" height="42" rx="21" fill="#E6EEE5"/>
+<rect x="1019.0" y="645" width="80" height="32" rx="16" fill="#FFFFFF" filter="url(#soft)"/>
+<text x="1059.0" y="667" font-size="15" font-weight="600" text-anchor="middle" fill="#232B25">春</text>
+<text x="1142.0" y="667" font-size="15" text-anchor="middle" fill="#626E63">秋</text>
+<rect x="1013.0" y="706" width="172" height="48" rx="24" fill="#121713"/>
+<text x="1099.0" y="737" font-size="16" font-weight="600" text-anchor="middle" fill="#FFFFFF">来館を予約する</text>
+<rect x="985" y="782" width="40" height="30" rx="7" fill="#F5F8F4" stroke="#E6EEE5"/>
+<rect x="1032" y="782" width="40" height="30" rx="7" fill="#EBF1EA" stroke="#E6EEE5"/>
+<rect x="1079" y="782" width="40" height="30" rx="7" fill="#E6EEE5" stroke="#E6EEE5"/>
+<rect x="1126" y="782" width="40" height="30" rx="7" fill="#626E63" stroke="#E6EEE5"/>
+<rect x="1173" y="782" width="40" height="30" rx="7" fill="#121713" stroke="#E6EEE5"/>
+<text x="1099.0" y="838" font-size="12.5" text-anchor="middle" fill="#626E63">#F5F8F4 · ink #121713</text>
+<rect x="1260" y="140" width="276" height="768" rx="22" fill="#F8F5EE" stroke="#EFE9DB"/>
+<rect x="1284" y="166" width="72" height="36" rx="18" fill="#F8F5EE" filter="url(#soft)"/>
+<circle cx="1304" cy="184" r="6" fill="#16130E"/>
+<line x1="1318" y1="179" x2="1342" y2="179" stroke="#16130E" stroke-width="2.4"/>
+<line x1="1318" y1="189" x2="1342" y2="189" stroke="#16130E" stroke-width="2.4"/>
+<rect x="1440" y="166" width="72" height="36" rx="18" fill="#FFFFFF" filter="url(#soft)"/>
+<circle cx="1460" cy="184" r="6" fill="#16130E"/>
+<line x1="1474" y1="179" x2="1498" y2="179" stroke="#16130E" stroke-width="2.4"/>
+<line x1="1474" y1="189" x2="1498" y2="189" stroke="#16130E" stroke-width="2.4"/>
+<text x="1398.0" y="268" font-size="30" font-weight="300" text-anchor="middle" fill="#2A2620">Paper</text>
+<text x="1398.0" y="298" font-size="15" text-anchor="middle" fill="#6E675C">ペーパー</text>
+<text x="1398.0" y="328" font-size="15" text-anchor="middle" fill="#0B5FA5">標本目録を見る ↗</text>
+<defs><clipPath id="m4"><rect x="1284" y="352" width="228" height="150" rx="16"/></clipPath></defs>
+<g clip-path="url(#m4)" filter="url(#media)"><rect x="1284" y="352" width="228" height="150" fill="#E3EBDD"/><path d="M1398.0 502 C 1395.0 452, 1401.0 414, 1398.0 382" stroke="#4A7A52" stroke-width="4" fill="none"/><ellipse cx="1364.0" cy="444" rx="38" ry="15" fill="#5E9468" transform="rotate(-32 1364.0 444)"/><ellipse cx="1434.0" cy="422" rx="40" ry="15" fill="#47785A" transform="rotate(28 1434.0 422)"/><ellipse cx="1370.0" cy="404" rx="30" ry="12" fill="#74A87E" transform="rotate(-26 1370.0 404)"/><circle cx="1398.0" cy="380" r="18" fill="#D98A4B"/><circle cx="1398.0" cy="380" r="8" fill="#B85C38"/><rect x="1284" y="486" width="228" height="16" fill="#8A6B4F"/></g>
+<text x="1284" y="554" font-size="18" font-weight="700" fill="#2A2620">見出しは太く、題は細く</text>
+<text x="1284" y="584" font-size="14.5" fill="#403B33">本文は濃いグレーで静かに。</text>
+<text x="1284" y="610" font-size="14.5" fill="#6E675C">補助情報は一段淡く置く。</text>
+<rect x="1312.0" y="640" width="172" height="42" rx="21" fill="#EFE9DB"/>
+<rect x="1318.0" y="645" width="80" height="32" rx="16" fill="#FFFFFF" filter="url(#soft)"/>
+<text x="1358.0" y="667" font-size="15" font-weight="600" text-anchor="middle" fill="#2A2620">春</text>
+<text x="1441.0" y="667" font-size="15" text-anchor="middle" fill="#6E675C">秋</text>
+<rect x="1312.0" y="706" width="172" height="48" rx="24" fill="#16130E"/>
+<text x="1398.0" y="737" font-size="16" font-weight="600" text-anchor="middle" fill="#FFFFFF">来館を予約する</text>
+<rect x="1284" y="782" width="40" height="30" rx="7" fill="#F8F5EE" stroke="#EFE9DB"/>
+<rect x="1331" y="782" width="40" height="30" rx="7" fill="#F2EDE2" stroke="#EFE9DB"/>
+<rect x="1378" y="782" width="40" height="30" rx="7" fill="#EFE9DB" stroke="#EFE9DB"/>
+<rect x="1425" y="782" width="40" height="30" rx="7" fill="#6E675C" stroke="#EFE9DB"/>
+<rect x="1472" y="782" width="40" height="30" rx="7" fill="#16130E" stroke="#EFE9DB"/>
+<text x="1398.0" y="838" font-size="12.5" text-anchor="middle" fill="#6E675C">#F8F5EE · ink #16130E</text>
+<line x1="64" y1="940" x2="1536" y2="940" stroke="#E4E6E2"/>
+<text x="64" y="972" font-size="14.5" fill="#666D68">Left pill in each column: fill = ground, drawn by shadow only. Right pill: white raised. Specimen labels are fictional.</text>
+</svg>

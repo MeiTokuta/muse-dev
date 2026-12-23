@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" font-family="Noto Sans, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" font-family="Noto Sans, Noto Sans CJK JP, sans-serif">
 <rect width="1600" height="1000" fill="#F7F8F5"/>
 <text x="64" y="60" font-size="15" letter-spacing="4" fill="#666D68" font-weight="600">PORCELAIN MONOTONE</text>
 <text x="64" y="128" font-size="56" font-weight="300" letter-spacing="2" fill="#242826">Porcelain Monotone</text>
@@ -48,17 +48,17 @@
 <text x="146" y="793" font-size="14" fill="#666D68">primary links only</text>
 <text x="494" y="775" font-size="15" text-anchor="end" fill="#666D68">#0B66C3</text>
 <text x="540" y="238" font-size="15" letter-spacing="3" fill="#666D68" font-weight="600">THE EXHIBIT — FRAME WITHDRAWS</text>
-<text x="800" y="300" font-size="44" font-weight="300" letter-spacing="6" text-anchor="middle" fill="#242826">Scenes</text>
-<text x="800" y="334" font-size="17" text-anchor="middle" fill="#0B66C3">Read the technical report ↗</text>
+<text x="800" y="300" font-size="44" font-weight="300" letter-spacing="6" text-anchor="middle" fill="#242826">Herbarium</text>
+<text x="800" y="334" font-size="17" text-anchor="middle" fill="#0B66C3">Browse the collection ↗</text>
 <defs><clipPath id="ex"><rect x="560" y="356" width="480" height="240" rx="18"/></clipPath></defs>
-<g clip-path="url(#ex)"><rect x="560" y="356" width="480" height="240" fill="#96C6DA"/><circle cx="935" cy="429" r="45" fill="#F0A650"/><polygon points="560,596 710,466 860,596" fill="#46826E"/><polygon points="740,596 900,446 1040,596" fill="#34695C"/><rect x="560" y="561" width="480" height="35" fill="#C4543A"/></g>
+<g clip-path="url(#ex)"><rect x="560" y="356" width="480" height="240" fill="#E3EBDD"/><path d="M800 596 C 796 520, 804 460, 800 396" stroke="#4A7A52" stroke-width="5" fill="none"/><ellipse cx="752" cy="500" rx="52" ry="20" fill="#5E9468" transform="rotate(-32 752 500)"/><ellipse cx="852" cy="462" rx="56" ry="21" fill="#47785A" transform="rotate(28 852 462)"/><ellipse cx="758" cy="438" rx="44" ry="17" fill="#74A87E" transform="rotate(-26 758 438)"/><circle cx="800" cy="392" r="26" fill="#D98A4B"/><circle cx="800" cy="392" r="11" fill="#B85C38"/><rect x="560" y="572" width="480" height="24" fill="#8A6B4F"/></g>
 <circle cx="800" cy="638" r="26" fill="#FFFFFF"/><polygon points="793,628 793,648 811,638" fill="#111312"/>
 <rect x="650" y="692" width="300" height="48" rx="24" fill="#ECEEEC"/><rect x="656" y="698" width="144" height="36" rx="18" fill="#FFFFFF"/>
-<text x="728" y="721" font-size="16" font-weight="600" text-anchor="middle" fill="#242826">Outdoor</text><text x="875" y="721" font-size="16" text-anchor="middle" fill="#666D68">Indoor</text>
-<text x="620" y="794" font-size="24" font-weight="600" text-anchor="middle" fill="#242826">1,024</text><text x="620" y="816" font-size="13" text-anchor="middle" fill="#666D68">Scenes</text>
-<text x="800" y="794" font-size="24" font-weight="600" text-anchor="middle" fill="#242826">48</text><text x="800" y="816" font-size="13" text-anchor="middle" fill="#666D68">Views</text>
-<text x="980" y="794" font-size="24" font-weight="600" text-anchor="middle" fill="#242826">12M</text><text x="980" y="816" font-size="13" text-anchor="middle" fill="#666D68">Faces</text>
-<rect x="660" y="852" width="280" height="54" rx="27" fill="#111312"/><text x="800" y="886" font-size="18" font-weight="600" text-anchor="middle" fill="#FFFFFF">Join Us</text>
+<text x="728" y="721" font-size="16" font-weight="600" text-anchor="middle" fill="#242826">Spring</text><text x="875" y="721" font-size="16" text-anchor="middle" fill="#666D68">Autumn</text>
+<text x="620" y="794" font-size="24" font-weight="600" text-anchor="middle" fill="#242826">3,214</text><text x="620" y="816" font-size="13" text-anchor="middle" fill="#666D68">Specimens</text>
+<text x="800" y="794" font-size="24" font-weight="600" text-anchor="middle" fill="#242826">86</text><text x="800" y="816" font-size="13" text-anchor="middle" fill="#666D68">Families</text>
+<text x="980" y="794" font-size="24" font-weight="600" text-anchor="middle" fill="#242826">412</text><text x="980" y="816" font-size="13" text-anchor="middle" fill="#666D68">Localities</text>
+<rect x="660" y="852" width="280" height="54" rx="27" fill="#111312"/><text x="800" y="886" font-size="18" font-weight="600" text-anchor="middle" fill="#FFFFFF">Plan a Visit</text>
 <text x="1110" y="238" font-size="15" letter-spacing="3" fill="#666D68" font-weight="600">VALUE BUDGET / VIEW</text>
 <rect x="1110.0" y="256" width="332.3" height="36" fill="#EFF2F1" stroke="#E4E6E2"/>
 <rect x="1442.3" y="256" width="59.6" height="36" fill="#FFFFFF" stroke="#E4E6E2"/>
@@ -82,5 +82,5 @@
 <text x="1110" y="768" font-size="16" fill="#3A3E3C">—  beige grounds, cardifying everything</text>
 <line x1="64" y1="946" x2="1536" y2="946" stroke="#E4E6E2"/>
 <text x="64" y="976" font-size="15" fill="#666D68">Frame: value only · Exhibit: colour · Exception: link blue</text>
-<text x="1536" y="976" font-size="15" text-anchor="end" fill="#666D68">porcelain_monotone v1.0</text>
+<text x="1536" y="976" font-size="15" text-anchor="end" fill="#666D68">porcelain_monotone v1.3</text>
 </svg>

@@ -8,7 +8,7 @@
 
 ## 状態
 
-Version 1.2（2026-12-23 公開）。今後の制作で使いながら育てていく前提です。
+Version 1.3（2026-12-23 公開）。v1.3 では、リファレンスボードの見本題材を無関係な題材（植物標本アーカイブ）の架空ラベルへ差し替え、出典名の記載を本 README の出典節に集約し、非公式表記を追加しました。今後の制作で使いながら育てていく前提です。
 
 ## 設計の核
 
@@ -40,13 +40,13 @@ Version 1.2（2026-12-23 公開）。今後の制作で使いながら育てて�
 - `skill/porcelain-monotone/SKILL.md` — Skill 本体（明度の予算、役割パレット、色調バリエーション、黒の配給、リンク青の例外、彩度の隔離、タイポグラフィ、レイアウト、影と磨りガラス、アンチパターン、制作ワークフロー、批判チェックリスト）。
 - `skill/porcelain-monotone/skill.yaml` — Skill のメタデータ。
 - `skill/porcelain-monotone/references/porcelain-reference-board.svg`（＋ PNG プレビュー）— 役割パレット、展示の原則、明度の予算、黒の配給を 1 枚にまとめた注釈付きリファレンスボード。
-- `skill/porcelain-monotone/references/tone-variants-board.png` — 白磁＋4 色調を同一レイアウトで比べる比較ボード（影だけのピルと白ピルの対比付き）。
+- `skill/porcelain-monotone/references/tone-variants-board.svg`（＋ PNG プレビュー）— 白磁＋4 色調を同一レイアウトで比べる比較ボード（影だけのピルと白ピルの対比付き）。見本の題材は植物標本アーカイブの架空ラベルです。
 
 ボードはいずれも較正と全体像の把握用であり、レイアウトのコピー用ではありません。
 
 ## 関連プロジェクト
 
-- [liquid-diagram](../liquid-diagram/) — LFM3 技術レポートの図版文法を一般化した Skill。色に意味を持たせる設計で、図の内部はそちらが担います。
+- [quiet-violet](../quiet-violet/) — 色に意味的役割を持たせる技術図の設計指針 Skill。図の内部はそちらが担います。
 - [flat-design-zip](../flat-design-zip/) — フラットデザイン＋ジップの設計指針 Skill。色面と細線で締める鋭い引き出しで、本 Skill は角丸と淡い影を許す柔らかい引き出しとして対になります。
 
 ## 導入方法
@@ -57,4 +57,8 @@ Version 1.2（2026-12-23 公開）。今後の制作で使いながら育てて�
 
 着想の出典: LLLab「LLScenes」（https://lllab.org/project/llscenes）の視覚表現の観察、および Apple Machine Learning の記事ページとの比較。本プロジェクトは両ページのレイアウト・文章・素材そのものではなく、そこから抽出した設計原則を独自に言語化したものです。パレットの Hex 値は実測値ではなく、本 Skill が提案する較正済みの出発値です。
 
-MIT License（`LICENSE` 参照）。対象は本プロジェクト（Skill 本体とドキュメント、リファレンスボード）です。
+本プロジェクトは非公式であり、LLLab および Apple との提携・公認関係はありません。プロジェクト名・社名等の商標・名称は各権利者に帰属します。
+
+MIT License（`LICENSE` 参照）。対象は作者が自ら書いた Skill 本体とドキュメント、リファレンスボードのみです。第三者の素材や商標には及びません。
+
+デザイン分析・Skill 化の権利リスク低減の指針は [docs/design-skill-guidelines.md](../../docs/design-skill-guidelines.md) にまとめています。
