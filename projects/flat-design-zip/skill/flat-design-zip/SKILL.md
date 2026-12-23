@@ -1,10 +1,10 @@
 # Flat Design + Zip — 現代版フラットデザイン指針
 
-Status: Version 1.1 (2026-12-08; published in the muse-dev repository under projects/flat-design-zip/, superseding v1.0 of 2026-12-07). Derived from a design discussion and prototyping session with the user (a modern-Metro concept for the blog "ideo, lingvo"). Original guidelines, written for this user; not adapted from an external skill. This is a living skill: the user intends to keep tuning it to their taste, so expect revisions as more projects apply it. v1.1 changes: serif font candidates researched (see Typography); Pattern B examples switched from rose–magenta to Japanese traditional colour (wa-iro) families, per the user's taste; Pattern B restructured as recommended computed gradient + optional wa-iro staircase; Seshat bundled under `fonts/` (CC0) as a serif option.
+Status: Version 1.2 (2026-12-23; v1.1 published 2026-12-08 in the muse-dev repository under projects/flat-design-zip/, superseding v1.0 of 2026-12-07). v1.2 changes: source-style naming generalised in this skill body (provenance lives in the project README); Seshat CC0 licence text bundled under `fonts/`. Derived from a design discussion and prototyping session with the user (a flat colour-field concept for the blog "ideo, lingvo"). Original guidelines, written for this user; not adapted from an external skill. This is a living skill: the user intends to keep tuning it to their taste, so expect revisions as more projects apply it. v1.1 changes: serif font candidates researched (see Typography); Pattern B examples switched from rose–magenta to Japanese traditional colour (wa-iro) families, per the user's taste; Pattern B restructured as recommended computed gradient + optional wa-iro staircase; Seshat bundled under `fonts/` (CC0) as a serif option.
 
 ## When to use
 
-Use when designing or restyling a UI, web page, Space or other visual surface where the user wants a flat, editorial, Metro-derived look that does not read as nostalgia and does not read as an AI template. Especially suited to reading surfaces (blogs, articles, documentation) and tool-like dashboards. For mass-market consumer apps, weigh the affordance cost first (see Affordance).
+Use when designing or restyling a UI, web page, Space or other visual surface where the user wants a flat, editorial, tile-grid colour-field look that does not read as nostalgia and does not read as an AI template. Especially suited to reading surfaces (blogs, articles, documentation) and tool-like dashboards. For mass-market consumer apps, weigh the affordance cost first (see Affordance).
 
 ## Reference board
 
@@ -14,7 +14,7 @@ An annotated visual reference is bundled at `references/zip-reference-board.svg`
 
 - **Strictly flat.** Square corners everywhere. No drop shadows, no gradients as decoration, no gloss, no neon. Hierarchy is carried only by colour planes, type size, and lightness steps.
 - **The zip.** One thin divider line (1–2px) that runs through the composition and gives it tension — named after the "zip" in Barnett Newman's colour-field paintings. The zip is a structural element, not decoration: it separates, aligns, and carries the accent when Pattern A is used.
-- **Metro skeleton, modern balance.** Typography-led layout, edge-to-edge content, strong grid alignment, minimal chrome. Never reproduce the 2012 palette or type settings as-is; that reads as a period costume, not a revival.
+- **Tile-grid skeleton, modern balance.** Typography-led layout, edge-to-edge content, strong grid alignment, minimal chrome. Never reproduce an early-2010s period palette or type settings as-is; that reads as a period costume, not a revival.
 - **Typography.** Display/headline positions (the places that must read strongest) may use a mincho/serif face (e.g. EB Garamond + Noto Serif JP) at a moderate weight — hierarchy by size and by typeface contrast, not by weight. Body text, labels, dates and other information text stay in a gothic/sans face. Avoid the current template habit of giant extra-bold grotesque headlines with tight tracking; it timestamps the work to the AI-landing-page era. For Japanese, bold gothic fills in and competes with colour planes — lighten the weight and open tracking slightly.
 - **Serif candidates (Latin display, researched 2026-12-08).** All free web fonts below are Google Fonts / SIL OFL unless noted.
   - *EB Garamond* — the default, confirmed by the user after a side-by-side prototype comparison (2026-12-08): it beat the Baskerville options on presence as well as elegance. Note: Sabon (a user favourite) is a commercial Linotype face and has no free web font; EB Garamond is its closest free relative, drawn from the same 1592 specimen Tschichold used for Sabon — so a Garamond choice already covers most of the Sabon taste. If Sabon's exact texture is ever required, it needs a paid licence (or an Adobe Fonts subscription).
@@ -29,7 +29,7 @@ An annotated visual reference is bundled at `references/zip-reference-board.svg`
 
 ## Affordance (the known weakness of flat design)
 
-Flat design's historical failure (Windows 8) was deleting operability cues along with decoration. Keep the surface flat in the still image and put affordance in behaviour and in signal discipline:
+Flat design's historical failure (the early flat era) was deleting operability cues along with decoration. Keep the surface flat in the still image and put affordance in behaviour and in signal discipline:
 
 - Reserve the accent colour as a signal (Pattern A): if only operable or linked elements carry it, colour itself means "you can act here".
 - Hover shifts lightness one step; press sinks; focus shows a line. Affordance appears in time, not in static ornament.
@@ -78,7 +78,7 @@ Low-saturation primary colours, used as fields, flowing as a gradient.
 - Rounded-corner cards with borders and soft shadows ("bento" grids) as a default container.
 - Neon or purple-aurora gradients, sparkle icons, glassmorphism applied system-wide.
 - Extra-bold grotesque display type as the automatic headline treatment.
-- The 2012 Metro palette (full-saturation cobalt/orange/green/red on white) used straight — it is a timestamp, not a style.
+- A period palette of full-saturation primary tiles on white, used straight — it is a timestamp, not a style.
 - Whitespace used to hide information; calm achieved by emptiness. Information density is welcome when the grid is disciplined.
 
 ## Workflow
