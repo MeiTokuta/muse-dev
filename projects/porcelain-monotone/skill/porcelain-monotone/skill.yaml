@@ -1,0 +1,5 @@
+name: "porcelain_monotone"
+title: "Porcelain Monotone — 白磁モノトーン"
+description: "Design guidelines for a refined white-based monotone style: warm off-white ground, very light grey surfaces doing most of the work, hierarchy carried by lightness value alone, near-black tightly rationed to line identity, emphasis and one terminal CTA, and saturated colour quarantined inside exhibited media with hyperlink blue as the frame's only chromatic exception. Thin letterspaced display type, centred headings, separation by whitespace on one continuous ground, rounded media, pill controls, white selected states and faint diffuse shadows. Use for project/research pages, portfolios, dataset and model releases, reading surfaces and calm UIs that should feel dignified and gallery-like. 白基調・モノトーン・薄いグレー・気品のあるWebデザイン、濃いグレーや黒を絞り、ハイパーリンクの青だけを例外にする配色に使う。"
+category: "Creation"
+include_in_prompt: false

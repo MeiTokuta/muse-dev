@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" font-family="Noto Sans, sans-serif">
+<rect width="1600" height="1000" fill="#F7F8F5"/>
+<text x="64" y="60" font-size="15" letter-spacing="4" fill="#666D68" font-weight="600">PORCELAIN MONOTONE</text>
+<text x="64" y="128" font-size="56" font-weight="300" letter-spacing="2" fill="#242826">Porcelain Monotone</text>
+<text x="64" y="168" font-size="21" fill="#3A3E3C">白磁モノトーン：濃さは配給制、色彩は展示するもの</text>
+<text x="1536" y="82" font-size="25" font-weight="300" text-anchor="end" fill="#242826">Darkness is rationed;</text>
+<text x="1536" y="116" font-size="25" font-weight="300" text-anchor="end" fill="#242826">colour is exhibited, not applied.</text>
+<line x1="64" y1="196" x2="1536" y2="196" stroke="#E4E6E2"/>
+<text x="64" y="238" font-size="15" letter-spacing="3" fill="#666D68" font-weight="600">VALUE ROLES</text>
+<rect x="64" y="254" width="64" height="38" rx="8" fill="#F7F8F5" stroke="#E4E6E2"/>
+<text x="146" y="269" font-size="17" font-weight="600" fill="#242826">Ground</text>
+<text x="146" y="289" font-size="14" fill="#666D68">warm off-white field</text>
+<text x="494" y="271" font-size="15" text-anchor="end" fill="#666D68">#F7F8F5</text>
+<rect x="64" y="310" width="64" height="38" rx="8" fill="#FFFFFF" stroke="#E4E6E2"/>
+<text x="146" y="325" font-size="17" font-weight="600" fill="#242826">Raised</text>
+<text x="146" y="345" font-size="14" fill="#666D68">floating parts, selected pill</text>
+<text x="494" y="327" font-size="15" text-anchor="end" fill="#666D68">#FFFFFF</text>
+<rect x="64" y="366" width="64" height="38" rx="8" fill="#EFF2F1" stroke="#E4E6E2"/>
+<text x="146" y="381" font-size="17" font-weight="600" fill="#242826">Pale surface</text>
+<text x="146" y="401" font-size="14" fill="#666D68">cards, quiet containers</text>
+<text x="494" y="383" font-size="15" text-anchor="end" fill="#666D68">#EFF2F1</text>
+<rect x="64" y="422" width="64" height="38" rx="8" fill="#ECEEEC" stroke="#E4E6E2"/>
+<text x="146" y="437" font-size="17" font-weight="600" fill="#242826">Track</text>
+<text x="146" y="457" font-size="14" fill="#666D68">control beds, wells</text>
+<text x="494" y="439" font-size="15" text-anchor="end" fill="#666D68">#ECEEEC</text>
+<rect x="64" y="478" width="64" height="38" rx="8" fill="#E4E6E2" stroke="#E4E6E2"/>
+<text x="146" y="493" font-size="17" font-weight="600" fill="#242826">Hairline</text>
+<text x="146" y="513" font-size="14" fill="#666D68">rare 1px rule</text>
+<text x="494" y="495" font-size="15" text-anchor="end" fill="#666D68">#E4E6E2</text>
+<rect x="64" y="534" width="64" height="38" rx="8" fill="#666D68" stroke="#E4E6E2"/>
+<text x="146" y="549" font-size="17" font-weight="600" fill="#242826">Secondary</text>
+<text x="146" y="569" font-size="14" fill="#666D68">labels, captions</text>
+<text x="494" y="551" font-size="15" text-anchor="end" fill="#666D68">#666D68</text>
+<rect x="64" y="590" width="64" height="38" rx="8" fill="#3A3E3C" stroke="#E4E6E2"/>
+<text x="146" y="605" font-size="17" font-weight="600" fill="#242826">Body</text>
+<text x="146" y="625" font-size="14" fill="#666D68">running text</text>
+<text x="494" y="607" font-size="15" text-anchor="end" fill="#666D68">#3A3E3C</text>
+<rect x="64" y="646" width="64" height="38" rx="8" fill="#242826" stroke="#E4E6E2"/>
+<text x="146" y="661" font-size="17" font-weight="600" fill="#242826">Heading</text>
+<text x="146" y="681" font-size="14" fill="#666D68">headings, numerals</text>
+<text x="494" y="663" font-size="15" text-anchor="end" fill="#666D68">#242826</text>
+<rect x="64" y="702" width="64" height="38" rx="8" fill="#111312" stroke="#E4E6E2"/>
+<text x="146" y="717" font-size="17" font-weight="600" fill="#242826">Ink</text>
+<text x="146" y="737" font-size="14" fill="#666D68">rationed near-black</text>
+<text x="494" y="719" font-size="15" text-anchor="end" fill="#666D68">#111312</text>
+<rect x="64" y="758" width="64" height="38" rx="8" fill="#0B66C3" stroke="#E4E6E2"/>
+<text x="146" y="773" font-size="17" font-weight="600" fill="#242826">Link blue</text>
+<text x="146" y="793" font-size="14" fill="#666D68">primary links only</text>
+<text x="494" y="775" font-size="15" text-anchor="end" fill="#666D68">#0B66C3</text>
+<text x="540" y="238" font-size="15" letter-spacing="3" fill="#666D68" font-weight="600">THE EXHIBIT — FRAME WITHDRAWS</text>
+<text x="800" y="300" font-size="44" font-weight="300" letter-spacing="6" text-anchor="middle" fill="#242826">Scenes</text>
+<text x="800" y="334" font-size="17" text-anchor="middle" fill="#0B66C3">Read the technical report ↗</text>
+<defs><clipPath id="ex"><rect x="560" y="356" width="480" height="240" rx="18"/></clipPath></defs>
+<g clip-path="url(#ex)"><rect x="560" y="356" width="480" height="240" fill="#96C6DA"/><circle cx="935" cy="429" r="45" fill="#F0A650"/><polygon points="560,596 710,466 860,596" fill="#46826E"/><polygon points="740,596 900,446 1040,596" fill="#34695C"/><rect x="560" y="561" width="480" height="35" fill="#C4543A"/></g>
+<circle cx="800" cy="638" r="26" fill="#FFFFFF"/><polygon points="793,628 793,648 811,638" fill="#111312"/>
+<rect x="650" y="692" width="300" height="48" rx="24" fill="#ECEEEC"/><rect x="656" y="698" width="144" height="36" rx="18" fill="#FFFFFF"/>
+<text x="728" y="721" font-size="16" font-weight="600" text-anchor="middle" fill="#242826">Outdoor</text><text x="875" y="721" font-size="16" text-anchor="middle" fill="#666D68">Indoor</text>
+<text x="620" y="794" font-size="24" font-weight="600" text-anchor="middle" fill="#242826">1,024</text><text x="620" y="816" font-size="13" text-anchor="middle" fill="#666D68">Scenes</text>
+<text x="800" y="794" font-size="24" font-weight="600" text-anchor="middle" fill="#242826">48</text><text x="800" y="816" font-size="13" text-anchor="middle" fill="#666D68">Views</text>
+<text x="980" y="794" font-size="24" font-weight="600" text-anchor="middle" fill="#242826">12M</text><text x="980" y="816" font-size="13" text-anchor="middle" fill="#666D68">Faces</text>
+<rect x="660" y="852" width="280" height="54" rx="27" fill="#111312"/><text x="800" y="886" font-size="18" font-weight="600" text-anchor="middle" fill="#FFFFFF">Join Us</text>
+<text x="1110" y="238" font-size="15" letter-spacing="3" fill="#666D68" font-weight="600">VALUE BUDGET / VIEW</text>
+<rect x="1110.0" y="256" width="332.3" height="36" fill="#EFF2F1" stroke="#E4E6E2"/>
+<rect x="1442.3" y="256" width="59.6" height="36" fill="#FFFFFF" stroke="#E4E6E2"/>
+<rect x="1501.9" y="256" width="21.3" height="36" fill="#BEC4C0" stroke="#E4E6E2"/>
+<rect x="1523.2" y="256" width="8.5" height="36" fill="#111312" stroke="#E4E6E2"/>
+<rect x="1531.7" y="256" width="4.3" height="36" fill="#0B66C3" stroke="#E4E6E2"/>
+<rect x="1110" y="309" width="18" height="18" rx="4" fill="#EFF2F1" stroke="#E4E6E2"/><text x="1140" y="323" font-size="16" fill="#3A3E3C">70–85% light band</text>
+<rect x="1110" y="339" width="18" height="18" rx="4" fill="#FFFFFF" stroke="#E4E6E2"/><text x="1140" y="353" font-size="16" fill="#3A3E3C">10–20% raised white</text>
+<rect x="1110" y="369" width="18" height="18" rx="4" fill="#BEC4C0" stroke="#E4E6E2"/><text x="1140" y="383" font-size="16" fill="#3A3E3C">&lt;5% mid greys</text>
+<rect x="1110" y="399" width="18" height="18" rx="4" fill="#111312" stroke="#E4E6E2"/><text x="1140" y="413" font-size="16" fill="#3A3E3C">&lt;2% ink</text>
+<rect x="1110" y="429" width="18" height="18" rx="4" fill="#0B66C3" stroke="#E4E6E2"/><text x="1140" y="443" font-size="16" fill="#3A3E3C">&lt;1% blue in frame</text>
+<text x="1110" y="489" font-size="15" letter-spacing="3" fill="#666D68" font-weight="600">BLACK RATION — PERMITTED</text>
+<text x="1110" y="524" font-size="16" fill="#3A3E3C">—  line identity: logo, icons, connectors</text>
+<text x="1110" y="552" font-size="16" fill="#3A3E3C">—  emphasis: names, defined terms</text>
+<text x="1110" y="580" font-size="16" fill="#3A3E3C">—  one terminal CTA mass per view</text>
+<text x="1110" y="608" font-size="16" fill="#3A3E3C">—  focus outline (accessibility)</text>
+<text x="1110" y="649" font-size="15" letter-spacing="3" fill="#666D68" font-weight="600">NEVER</text>
+<text x="1110" y="684" font-size="16" fill="#3A3E3C">—  black bands, nav bars, table headers</text>
+<text x="1110" y="712" font-size="16" fill="#3A3E3C">—  black selected states (use white pill)</text>
+<text x="1110" y="740" font-size="16" fill="#3A3E3C">—  blue fills, blue headings, blue icons</text>
+<text x="1110" y="768" font-size="16" fill="#3A3E3C">—  beige grounds, cardifying everything</text>
+<line x1="64" y1="946" x2="1536" y2="946" stroke="#E4E6E2"/>
+<text x="64" y="976" font-size="15" fill="#666D68">Frame: value only · Exhibit: colour · Exception: link blue</text>
+<text x="1536" y="976" font-size="15" text-anchor="end" fill="#666D68">porcelain_monotone v1.0</text>
+</svg>

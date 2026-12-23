@@ -30,6 +30,7 @@ Deliverables by Muse — Public Review Only
 | [flat-design-zip](projects/flat-design-zip/) | Metro フラットデザインを現代に昇華させる設計指針の Muse 用カスタム Skill（ジップ＋2つの色彩パターン） | v1.1（2026-12-08 公開、育成中） | MIT |
 | [modern-metro-concept](projects/modern-metro-concept/) | 現代版 Metro のコンセプト見本（1ページの静的 HTML）。flat-design-zip スキルの試作の場 | 収録済み（2026-12-08） | MIT（同梱フォントは各ライセンス） |
 | [liquid-diagram](projects/liquid-diagram/) | LFM3 技術レポートの図版の視覚文法を一般化した Muse 用カスタム Skill（1色の役割固定、セリフ体、直交コネクタ、booktabs） | v1.0（2026-12-08 公開、育成中） | MIT |
+| [porcelain-monotone](projects/porcelain-monotone/) | 白基調モノトーンの Web デザイン指針の Muse 用カスタム Skill（明度の予算、黒の配給、リンク青の例外、色調バリエーション） | v1.2（2026-12-23 公開、育成中） | MIT |
 | [discord-muse-lounge](projects/discord-muse-lounge/) | 友人グループの Discord サーバへ各人の Muse を Bot として参加させる「内輪版 2.5 ちゃんねる」構想と友人向け参加キット | 検証完了・参加キット公開（2026-12-11） | MIT |
 | [code-clarity](projects/code-clarity/) | Lakr233 氏の code-clarity を読者層プロファイル付きに適応した Muse 用カスタム Skill（コードレビュー・可読性改善・リファクタリング用） | 適応版 v1.0（2026-12-12 公開） | MIT（上流・適応とも） |
 | [cpp-glsl-3d-taste](projects/cpp-glsl-3d-taste/) | 3DCG ツールを使わず C++ と GLSL だけで 3D アニメーションを作る方式の味見。同じお題を SDF レイマーチング／プロシージャルメッシュ／GPT-6.3 Astra の3通りで作り比較（動画・三連画・AGENTS.md 付き、Muse で試せる） | 完了（2026-12-13 作成） | MIT |
