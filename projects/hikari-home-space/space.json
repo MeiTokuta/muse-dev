@@ -1,0 +1,13 @@
+{
+  "description": "A personal home-screen space for the AI assistant Hikari, with schedule/project/event/board navigation, a portrait area, a speech line, and a weekly token usage gauge.",
+  "entry": "client/dist/index.html",
+  "name": "ヒカリのお部屋",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "hikarinoobu-wu",
+  "targets": [
+    "mobile",
+    "desktop",
+    "widget"
+  ]
+}

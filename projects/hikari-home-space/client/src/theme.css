@@ -1,0 +1,286 @@
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Noto+Sans+JP:wght@200;300;400;500&display=swap');
+@import "tailwindcss";
+@import "tailwindcss-safe-area";
+
+@theme {
+  --text-xs: 12px;
+  --text-xs--line-height: 16px;
+  --text-sm: 14px;
+  --text-sm--line-height: 20px;
+  --text-base: 16px;
+  --text-base--line-height: 24px;
+  --text-lg: 18px;
+  --text-lg--line-height: 28px;
+  --text-xl: 20px;
+  --text-xl--line-height: 28px;
+  --text-2xl: 24px;
+  --text-2xl--line-height: 32px;
+  --text-3xl: 30px;
+  --text-3xl--line-height: 36px;
+  --text-4xl: 36px;
+  --text-4xl--line-height: 40px;
+  --text-5xl: 48px;
+  --text-5xl--line-height: 52px;
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: #1d1418;
+  --surface: #37242b;
+  --text: #f3ece7;
+  --dim: #b9a7ab;
+  --border: #57404a;
+  --accent: #c65b6e;
+  --on-accent: #ffffff;
+  --radius: 0px;
+  --space-surface: var(--surface);
+  --space-surface-alt: var(--surface);
+  --space-muted: var(--dim);
+  --space-border: var(--border);
+  --space-accent: var(--accent);
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f9f5f5;
+    --surface: #ffffff;
+    --text: #3d3438;
+    --dim: #9a8a90;
+    --border: #eadfe1;
+    --accent: #b04a5e;
+    --on-accent: #ffffff;
+  }
+}
+
+/* Phone tap targets: at least 32px tall. */
+@layer base {
+  button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
+    min-height: 2rem;
+  }
+}
+
+/* ---- ヒカリのお部屋: two faces over one skeleton ---- */
+
+.room {
+  --room-pad: clamp(26px, 7vw, 40px);
+  overflow-x: clip;
+  transition: background 0.7s ease, color 0.7s ease;
+}
+.room * {
+  transition:
+    background-color 0.7s ease,
+    border-color 0.7s ease,
+    color 0.7s ease,
+    box-shadow 0.7s ease,
+    opacity 0.4s ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  .room, .room * { transition: none; }
+}
+
+/* Ink Rose — flat, square, graph paper over an ink-rose gradient */
+.room-ink {
+  --room-text: #f3ece7;
+  --room-dim: #b9a7ab;
+  --room-faint: #8a737b;
+  --room-line: rgba(243, 236, 231, 0.28);
+  --room-rose: #c65b6e;
+  --room-portrait-shadow: rgba(10, 5, 8, 0.55);
+  --room-font: "EB Garamond", "Hiragino Mincho ProN", serif;
+  background:
+    linear-gradient(rgba(243, 236, 231, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(243, 236, 231, 0.045) 1px, transparent 1px),
+    linear-gradient(168deg, #37242b 0%, #281a20 55%, #1d1418 100%);
+  background-size: 28px 28px, 28px 28px, 100% 100%;
+  color: var(--room-text);
+  font-family: var(--room-font);
+}
+
+/* Porcelain — pale rose daylight, soft white surfaces */
+.room-porcelain {
+  --room-text: #3d3438;
+  --room-dim: #8d7c82;
+  --room-faint: #b3a3a8;
+  --room-line: rgba(61, 52, 56, 0.16);
+  --room-rose: #b04a5e;
+  --room-portrait-shadow: rgba(176, 74, 94, 0.28);
+  --room-font: "Noto Sans JP", "Hiragino Kaku Gothic ProN", sans-serif;
+  background: #f9f5f5;
+  color: var(--room-text);
+  font-family: var(--room-font);
+}
+
+.room-label {
+  font-size: 10px;
+  letter-spacing: 0.34em;
+  text-transform: uppercase;
+}
+.room-porcelain .room-label { letter-spacing: 0.26em; }
+/* Small labels may cross the portrait; a soft halo keeps them readable. */
+.room-ink .room-label { text-shadow: 0 1px 8px rgba(20, 12, 16, 0.9); }
+.room-porcelain .room-label { text-shadow: 0 1px 8px rgba(249, 245, 245, 0.95); }
+
+.room-clock {
+  font-size: clamp(56px, 16.5vw, 92px);
+  line-height: 1;
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+}
+.room-ink .room-clock { font-weight: 400; }
+.room-porcelain .room-clock { font-weight: 200; letter-spacing: 0.02em; }
+
+/* Section buttons */
+.room-btn {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: 44px;
+  padding: 0 14px;
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  text-align: left;
+  cursor: pointer;
+  background: transparent;
+  color: var(--room-dim);
+}
+.room-ink .room-btn {
+  border: 1px solid var(--room-line);
+  border-left: 3px solid transparent;
+  border-radius: 0;
+  background: rgba(29, 20, 24, 0.5);
+}
+.room-ink .room-btn[aria-pressed="true"] {
+  border-color: var(--room-rose);
+  border-left: 3px solid var(--room-text);
+  background: rgba(198, 91, 110, 0.2);
+  color: var(--room-text);
+}
+/* Porcelain surfaces are frosted glass: diffusion only (blur + slight
+   desaturation), no refraction, edge highlight, or motion. Mostly opaque
+   white so text stays readable where the portrait passes behind. */
+.room-porcelain .room-btn {
+  border: 1px solid transparent;
+  border-radius: 999px;
+  background: rgba(240, 230, 231, 0.7);
+  -webkit-backdrop-filter: blur(12px) saturate(0.85);
+  backdrop-filter: blur(12px) saturate(0.85);
+}
+.room-porcelain .room-btn[aria-pressed="true"] {
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--room-text);
+  box-shadow: 0 6px 18px rgba(176, 74, 94, 0.14), 0 1px 3px rgba(61, 52, 56, 0.08);
+}
+
+/* Portrait cutout — large on the right, overflowing below the old frame.
+   The figure's centre sits near 71% of the width (both themes), so the
+   hair tips just touch / slightly pass the right edge, the face stays
+   fully on screen, and the left button column overlaps far less.
+   The top stays clear of the clock row so the face is never covered;
+   all UI blocks render in front (z-10 in App.tsx). */
+.room-portrait {
+  position: absolute;
+  top: clamp(116px, 15dvh, 160px);
+  right: -13%;
+  width: min(85%, 440px, 59dvh);
+  z-index: 0;
+  pointer-events: none;
+  user-select: none;
+}
+.room-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 18px 26px var(--room-portrait-shadow));
+  animation: room-portrait-in 0.6s ease both;
+}
+@keyframes room-portrait-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .room-portrait img { animation: none; }
+}
+
+/* Panel + speech surfaces */
+.room-panel {
+  min-height: 72px;
+}
+.room-ink .room-panel {
+  border-top: 1px solid var(--room-line);
+  background: rgba(29, 20, 24, 0.55);
+  padding: 12px 18px;
+}
+.room-porcelain .room-panel {
+  background: rgba(255, 255, 255, 0.78);
+  -webkit-backdrop-filter: blur(18px) saturate(0.85);
+  backdrop-filter: blur(18px) saturate(0.85);
+  border-radius: 20px;
+  box-shadow: 0 10px 26px rgba(176, 74, 94, 0.1), 0 1px 4px rgba(61, 52, 56, 0.05);
+  padding: 18px 20px;
+}
+.room-speech {
+  font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", sans-serif;
+  font-size: 13.5px;
+  font-weight: 300;
+  line-height: 1.9;
+  letter-spacing: 0.04em;
+}
+.room-porcelain .room-speech {
+  background: rgba(255, 255, 255, 0.78);
+  -webkit-backdrop-filter: blur(18px) saturate(0.85);
+  backdrop-filter: blur(18px) saturate(0.85);
+  border-radius: 20px;
+  box-shadow: 0 10px 26px rgba(176, 74, 94, 0.1), 0 1px 4px rgba(61, 52, 56, 0.05);
+  padding: 14px 20px;
+}
+/* Speech sits over the portrait's legs, so Ink gets a flat dark backing. */
+.room-ink .room-speech {
+  background: rgba(29, 20, 24, 0.55);
+  padding: 10px 18px;
+}
+.room-ink .room-panel .room-speech {
+  background: transparent;
+  padding: 0;
+}
+
+/* Weekly token gauge — the zip line along the bottom edge */
+.room-gauge-track {
+  height: 2px;
+  width: 100%;
+  overflow: hidden;
+}
+.room-ink .room-gauge-track { background: rgba(243, 236, 231, 0.16); border-radius: 0; }
+.room-porcelain .room-gauge-track { background: #eadfe1; border-radius: 999px; height: 3px; }
+.room-gauge-fill {
+  height: 100%;
+  transition: width 0.9s ease;
+}
+.room-ink .room-gauge-fill { background: var(--room-rose); }
+.room-porcelain .room-gauge-fill { background: #3d3438; border-radius: 999px; }
+
+/* Theme toggle */
+.room-toggle {
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  line-height: 1.9;
+  white-space: normal;
+  text-transform: uppercase;
+  color: var(--room-faint);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 8px 2px;
+  min-height: 36px;
+}
+.room-toggle b { color: var(--room-text); font-weight: 500; }
+.room-ink .room-toggle { text-shadow: 0 1px 8px rgba(20, 12, 16, 0.9); }
+.room-porcelain .room-toggle { text-shadow: 0 1px 8px rgba(249, 245, 245, 0.95); }
+.room-porcelain .room-panel .room-speech {
+  background: transparent;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: none;
+  padding: 0;
+  border-radius: 0;
+}
